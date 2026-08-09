@@ -1,0 +1,669 @@
+{"audio_filename": "apathetic_0001.wav", "prompt_text": "[PROMPT: Read like a staffer with delayed flatness] Yeah, I saw the email. I'll get to it."}
+{"audio_filename": "apathetic_0002.wav", "prompt_text": "[PROMPT: Read like a coworker with reluctant shrug] I suppose someone needs to do it."}
+{"audio_filename": "apathetic_0003.wav", "prompt_text": "[PROMPT: Read like a participant with hollow tone] It's not like it makes much difference anyway."}
+{"audio_filename": "apathetic_0004.wav", "prompt_text": "[PROMPT: Read like a planner with empty compliance] Okay, I'll add it to the list."}
+{"audio_filename": "apathetic_0005.wav", "prompt_text": "[PROMPT: Read like a teammate with indifferent agreement] If that's what you want, sure."}
+{"audio_filename": "apathetic_0006.wav", "prompt_text": "[PROMPT: Read like a voter with disengaged calm] I don't really have an opinion on that."}
+{"audio_filename": "apathetic_0007.wav", "prompt_text": "[PROMPT: Read like a bystander with detached suggestion] Someone should probably take care of that."}
+{"audio_filename": "apathetic_0008.wav", "prompt_text": "[PROMPT: Read like a slacker with postponed energy] I'll do it when I get around to it."}
+{"audio_filename": "apathetic_0009.wav", "prompt_text": "[PROMPT: Read like a guest with passive acceptance] It's fine. I don't mind either way."}
+{"audio_filename": "apathetic_0010.wav", "prompt_text": "[PROMPT: Read like a colleague with boundary flatness] It's not my problem to solve."}
+{"audio_filename": "apathetic_0011.wav", "prompt_text": "[PROMPT: Read like a friend with conditional presence] I'll show up if nothing else comes up."}
+{"audio_filename": "apathetic_0012.wav", "prompt_text": "[PROMPT: Read like a participant with exhausted neutrality] I don't see the point in arguing about it."}
+{"audio_filename": "apathetic_0013.wav", "prompt_text": "[PROMPT: Read like a citizen with passive compliance] I'll vote if they send me a ballot."}
+{"audio_filename": "apathetic_0014.wav", "prompt_text": "[PROMPT: Read like a client with bureaucratic indifference] I suppose I'll sign the form if needed."}
+{"audio_filename": "apathetic_0015.wav", "prompt_text": "[PROMPT: Read like a stakeholder with personal detachment] It doesn't really affect me either way."}
+{"audio_filename": "apathetic_0016.wav", "prompt_text": "[PROMPT: Read like an attendee with obligatory tone] I'll be there if I have to be."}
+{"audio_filename": "apathetic_0017.wav", "prompt_text": "[PROMPT: Read like a decider with zero preference] I don't care which option we pick."}
+{"audio_filename": "apathetic_0018.wav", "prompt_text": "[PROMPT: Read like a contributor with cynical detachment] It's not like anyone actually reads those."}
+{"audio_filename": "apathetic_0019.wav", "prompt_text": "[PROMPT: Read like a recipient with low priority] I'll respond when I get a chance."}
+{"audio_filename": "apathetic_0020.wav", "prompt_text": "[PROMPT: Read like a remote worker with conditional engagement] Sure, I'll join the call if I'm free."}
+{"audio_filename": "apathetic_0022.wav", "prompt_text": "[PROMPT: Read like a subordinate with hollow obedience] I'll do it the way you asked, I guess."}
+{"audio_filename": "apathetic_0024.wav", "prompt_text": "[PROMPT: Read like a former member with disengagement] I don't really follow the discussion anymore."}
+{"audio_filename": "apathetic_0025.wav", "prompt_text": "[PROMPT: Read like a respondent with reluctant participation] I suppose I'll answer the survey."}
+{"audio_filename": "apathetic_0026.wav", "prompt_text": "[PROMPT: Read like a contributor with invisible effort] It's not like anyone checks anyway."}
+{"audio_filename": "apathetic_0027.wav", "prompt_text": "[PROMPT: Read like a user with forced adaptation] Fine, I'll switch to the new system."}
+{"audio_filename": "apathetic_0028.wav", "prompt_text": "[PROMPT: Read like a creator with delayed reflection] Yeah, I'll review the feedback someday."}
+{"audio_filename": "apathetic_0029.wav", "prompt_text": "[PROMPT: Read like a citizen with civic detachment] It doesn't really concern me personally."}
+{"audio_filename": "apathetic_0030.wav", "prompt_text": "[PROMPT: Read like a peacemaker with emotional withdrawal] It's not worth arguing about, honestly."}
+{"audio_filename": "apathetic_0032.wav", "prompt_text": "[PROMPT: Read like a staffer with hollow compliance] They haven't replied yet."}
+{"audio_filename": "apathetic_0033.wav", "prompt_text": "[PROMPT: Read like a remote worker with digital fatigue] The update is still downloading."}
+{"audio_filename": "apathetic_0034.wav", "prompt_text": "[PROMPT: Read like a user with procedural resignation] I'm waiting for the confirmation email."}
+{"audio_filename": "apathetic_0035.wav", "prompt_text": "[PROMPT: Read like a user with tech surrender] The file hasn't uploaded completely."}
+{"audio_filename": "apathetic_0036.wav", "prompt_text": "[PROMPT: Read like a contributor with voice futility] They're still reviewing the proposal."}
+{"audio_filename": "apathetic_0037.wav", "prompt_text": "[PROMPT: Read like an employee with process fatigue] The response is taking longer than expected."}
+{"audio_filename": "apathetic_0038.wav", "prompt_text": "[PROMPT: Read like a user with security resignation] I haven't received the access code."}
+{"audio_filename": "apathetic_0043.wav", "prompt_text": "[PROMPT: Read like a coordinator with procedural fatigue] They haven't sent the final approval."}
+{"audio_filename": "apathetic_0044.wav", "prompt_text": "[PROMPT: Read like a lab tech with routine delay] I'm still waiting for the test results."}
+{"audio_filename": "apathetic_0045.wav", "prompt_text": "[PROMPT: Read like a user with tech resignation] The connection hasn't been established yet."}
+{"audio_filename": "apathetic_0046.wav", "prompt_text": "[PROMPT: Read like a citizen with bureaucratic fatigue] They're still processing the request."}
+{"audio_filename": "apathetic_0047.wav", "prompt_text": "[PROMPT: Read like a maintainer with CI fatigue] The build hasn't completed successfully."}
+{"audio_filename": "apathetic_0048.wav", "prompt_text": "[PROMPT: Read like a contractor with paperwork numbness] I haven't received the signed contract."}
+{"audio_filename": "apathetic_0049.wav", "prompt_text": "[PROMPT: Read like a committee member with ritual fatigue] The review cycle is still ongoing."}
+{"audio_filename": "apathetic_0050.wav", "prompt_text": "[PROMPT: Read like an employee with calendar apathy] They haven't posted the updated schedule."}
+{"audio_filename": "apathetic_0052.wav", "prompt_text": "[PROMPT: Read like a contractor with hollow compliance] Let's proceed with the integration plan."}
+{"audio_filename": "apathetic_0053.wav", "prompt_text": "[PROMPT: Read like a rep with procedural resignation] I'll take ownership of the client escalation."}
+{"audio_filename": "apathetic_0054.wav", "prompt_text": "[PROMPT: Read like a dev with design fatigue] We should go with the modular architecture."}
+{"audio_filename": "apathetic_0055.wav", "prompt_text": "[PROMPT: Read like a liaison with meeting numbness] I'll handle the stakeholder alignment meeting."}
+{"audio_filename": "apathetic_0056.wav", "prompt_text": "[PROMPT: Read like a team member with milestone apathy] Let's commit to the Q3 launch date."}
+{"audio_filename": "apathetic_0057.wav", "prompt_text": "[PROMPT: Read like an engineer with iteration fatigue] I'll move forward with the prototype build."}
+{"audio_filename": "apathetic_0058.wav", "prompt_text": "[PROMPT: Read like a coordinator with bottleneck numbness] We can proceed once legal signs off."}
+{"audio_filename": "apathetic_0060.wav", "prompt_text": "[PROMPT: Read like a ops engineer with infra fatigue] Let's choose the cloud-native approach."}
+{"audio_filename": "apathetic_0061.wav", "prompt_text": "[PROMPT: Read like a PMO analyst with process numbness] I'll coordinate the cross-functional rollout."}
+{"audio_filename": "apathetic_0063.wav", "prompt_text": "[PROMPT: Read like a strategist with deck fatigue] I'll finalize the go-to-market strategy today."}
+{"audio_filename": "apathetic_0064.wav", "prompt_text": "[PROMPT: Read like an approver with formality compliance] Let's approve the budget allocation now."}
+{"audio_filename": "apathetic_0065.wav", "prompt_text": "[PROMPT: Read like a dev with checkbox fatigue] I'll drive the security compliance effort."}
+{"audio_filename": "apathetic_0066.wav", "prompt_text": "[PROMPT: Read like an HRBP with process numbness] We can proceed with the hire offer."}
+{"audio_filename": "apathetic_0067.wav", "prompt_text": "[PROMPT: Read like a sysadmin with upgrade resignation] I'll own the migration to the new platform."}
+{"audio_filename": "apathetic_0068.wav", "prompt_text": "[PROMPT: Read like a buyer with RFP fatigue] Let's lock in the vendor selection today."}
+{"audio_filename": "apathetic_0071.wav", "prompt_text": "[PROMPT: Read like a participant with blame-game fatigue] I'll lead the post-mortem analysis session."}
+{"audio_filename": "apathetic_0072.wav", "prompt_text": "[PROMPT: Read like a dev with instrumentation fatigue] Let's move forward with the A/B test setup."}
+{"audio_filename": "apathetic_0073.wav", "prompt_text": "[PROMPT: Read like a designer with deck fatigue] I'll manage the investor presentation prep."}
+{"audio_filename": "apathetic_0075.wav", "prompt_text": "[PROMPT: Read like a responder with drill fatigue] I'll coordinate the crisis response team."}
+{"audio_filename": "apathetic_0076.wav", "prompt_text": "[PROMPT: Read like a lawyer with clause fatigue] Let's finalize the partnership agreement today."}
+{"audio_filename": "apathetic_0077.wav", "prompt_text": "[PROMPT: Read like a staffer with habitual indifference] Oh, you remembered my coffee order."}
+{"audio_filename": "apathetic_0078.wav", "prompt_text": "[PROMPT: Read like a peer with perfunctory thanks] Thanks for staying late to help."}
+{"audio_filename": "apathetic_0079.wav", "prompt_text": "[PROMPT: Read like a reviewer with document fatigue] You brought the report after all."}
+{"audio_filename": "apathetic_0080.wav", "prompt_text": "[PROMPT: Read like a user with habitual excuse] Sorry I missed your call earlier."}
+{"audio_filename": "apathetic_0081.wav", "prompt_text": "[PROMPT: Read like a worker with obligatory compliance] Sure, I can cover your shift."}
+{"audio_filename": "apathetic_0082.wav", "prompt_text": "[PROMPT: Read like a attendee with ritual presence] Oh, you joined the meeting after all."}
+{"audio_filename": "apathetic_0083.wav", "prompt_text": "[PROMPT: Read like a staffer with disengaged consent] Fine, we can discuss it later."}
+{"audio_filename": "apathetic_0085.wav", "prompt_text": "[PROMPT: Read like a clerk with routine request] Sorry, I didn't catch your name."}
+{"audio_filename": "apathetic_0086.wav", "prompt_text": "[PROMPT: Read like a regular with habitual comment] Oh, you brought snacks—how thoughtful."}
+{"audio_filename": "apathetic_0087.wav", "prompt_text": "[PROMPT: Read like a reviewer with checkbox fatigue] Thanks for the feedback on the draft."}
+{"audio_filename": "apathetic_0089.wav", "prompt_text": "[PROMPT: Read like an attendee with disengaged departure] Sorry, I'll step out for this part."}
+{"audio_filename": "apathetic_0090.wav", "prompt_text": "[PROMPT: Read like a staffer with obligatory presence] Oh, you came to the team lunch."}
+{"audio_filename": "apathetic_0091.wav", "prompt_text": "[PROMPT: Read like a participant with mechanical duty] Sure, I'll take notes for you."}
+{"audio_filename": "apathetic_0092.wav", "prompt_text": "[PROMPT: Read like a local with habitual response] Thanks for holding the door."}
+{"audio_filename": "apathetic_0093.wav", "prompt_text": "[PROMPT: Read like a volunteer with routine acknowledgment] You helped with the setup—really appreciate it."}
+{"audio_filename": "apathetic_0094.wav", "prompt_text": "[PROMPT: Read like a staffer with reluctant compliance] Fine, I'll go first if no one else will."}
+{"audio_filename": "apathetic_0095.wav", "prompt_text": "[PROMPT: Read like a resident with habitual comment] Oh, you brought your dog—how nice."}
+{"audio_filename": "apathetic_0096.wav", "prompt_text": "[PROMPT: Read like a speaker with procedural afterthought] Sorry, I forgot to mention that earlier."}
+{"audio_filename": "apathetic_0097.wav", "prompt_text": "[PROMPT: Read like an engineer with shift fatigue] The system is operating within normal parameters."}
+{"audio_filename": "apathetic_0098.wav", "prompt_text": "[PROMPT: Read like an admin with uptime numbness] The network is stable and responsive."}
+{"audio_filename": "apathetic_0101.wav", "prompt_text": "[PROMPT: Read like a compliance officer with audit fatigue] The security scan has completed with no critical issues."}
+{"audio_filename": "apathetic_0103.wav", "prompt_text": "[PROMPT: Read like a night-shift nurse with routine check] The patient's vitals are stable and normal."}
+{"audio_filename": "apathetic_0104.wav", "prompt_text": "[PROMPT: Read like a developer with CI fatigue] The build pipeline is green across all branches."}
+{"audio_filename": "apathetic_0105.wav", "prompt_text": "[PROMPT: Read like an admin with change fatigue] The firewall rules have been applied successfully."}
+{"audio_filename": "apathetic_0107.wav", "prompt_text": "[PROMPT: Read like an ETL engineer with pipeline fatigue] The data migration has completed without errors."}
+{"audio_filename": "apathetic_0108.wav", "prompt_text": "[PROMPT: Read like a support agent with ticket fatigue] The authentication service is online and responsive."}
+{"audio_filename": "apathetic_0110.wav", "prompt_text": "[PROMPT: Read like an admin with rotation fatigue] The certificate is valid for another 90 days."}
+{"audio_filename": "apathetic_0111.wav", "prompt_text": "[PROMPT: Read like a dev with YAML fatigue] The container orchestration is functioning as designed."}
+{"audio_filename": "apathetic_0114.wav", "prompt_text": "[PROMPT: Read like a responder with drill fatigue] The incident has been resolved and closed."}
+{"audio_filename": "apathetic_0115.wav", "prompt_text": "[PROMPT: Read like a reviewer with checkbox fatigue] The compliance audit passed with no findings."}
+{"audio_filename": "apathetic_0117.wav", "prompt_text": "[PROMPT: Read like a dev with toggle fatigue] The feature flag is enabled for 10% of users."}
+{"audio_filename": "apathetic_0120.wav", "prompt_text": "[PROMPT: Read like an admin with change fatigue] The DNS records have propagated globally."}
+{"audio_filename": "confident_0001.wav", "prompt_text": "[PROMPT: Read like a lead scientist with calm authority] The results are in, and they confirm our hypothesis."}
+{"audio_filename": "confident_0002.wav", "prompt_text": "[PROMPT: Read like a seasoned analyst with steady conviction] I've reviewed all the data—this is the right decision."}
+{"audio_filename": "confident_0003.wav", "prompt_text": "[PROMPT: Read like a project manager with assured clarity] We can meet the deadline without compromising quality."}
+{"audio_filename": "confident_0005.wav", "prompt_text": "[PROMPT: Read like an executive with poised readiness] I'm ready to present the plan to the board."}
+{"audio_filename": "confident_0006.wav", "prompt_text": "[PROMPT: Read like a commander with firm reassurance] There's no need to second-guess the strategy now."}
+{"audio_filename": "confident_0007.wav", "prompt_text": "[PROMPT: Read like a coach with grounded optimism] The team has everything it needs to succeed."}
+{"audio_filename": "confident_0008.wav", "prompt_text": "[PROMPT: Read like a senior advisor with unwavering resolve] I stand by my recommendation."}
+{"audio_filename": "confident_0009.wav", "prompt_text": "[PROMPT: Read like a group leader with energetic control] Let's move forward with option A."}
+{"audio_filename": "confident_0010.wav", "prompt_text": "[PROMPT: Read like a flight director with calm precision] All systems are functioning as expected."}
+{"audio_filename": "confident_0011.wav", "prompt_text": "[PROMPT: Read like an engineer with technical assurance] This solution addresses the root cause, not just the symptoms."}
+{"audio_filename": "confident_0012.wav", "prompt_text": "[PROMPT: Read like a crisis responder with calm experience] I've handled similar situations many times before."}
+{"audio_filename": "confident_0013.wav", "prompt_text": "[PROMPT: Read like a data scientist with quiet certainty] The numbers don't lie—this model is robust."}
+{"audio_filename": "confident_0014.wav", "prompt_text": "[PROMPT: Read like an architect with grounded pride] You can trust this design to perform under pressure."}
+{"audio_filename": "confident_0015.wav", "prompt_text": "[PROMPT: Read like a QA lead with meticulous confidence] We've stress-tested every component thoroughly."}
+{"audio_filename": "confident_0016.wav", "prompt_text": "[PROMPT: Read like a logistics director with decisive clarity] This is the most efficient path forward."}
+{"audio_filename": "confident_0017.wav", "prompt_text": "[PROMPT: Read like a turnaround consultant with steady command] I know exactly how to get us back on track."}
+{"audio_filename": "confident_0018.wav", "prompt_text": "[PROMPT: Read like a sales lead with assured projection] The client will see the value immediately."}
+{"audio_filename": "confident_0019.wav", "prompt_text": "[PROMPT: Read like a clinical researcher with factual poise] Our method has a 98% success rate in trials."}
+{"audio_filename": "confident_0020.wav", "prompt_text": "[PROMPT: Read like a pilot with calm reassurance] I've got this under control—everything's on track."}
+{"audio_filename": "confident_0023.wav", "prompt_text": "[PROMPT: Read like a security expert with thorough confidence] I'm certain we've covered all edge cases."}
+{"audio_filename": "confident_0025.wav", "prompt_text": "[PROMPT: Read like a compliance officer with composed readiness] We're fully prepared for the audit."}
+{"audio_filename": "confident_0027.wav", "prompt_text": "[PROMPT: Read like a science communicator with clear mastery] I can explain this in a way anyone will understand."}
+{"audio_filename": "confident_0028.wav", "prompt_text": "[PROMPT: Read like a portfolio manager with grounded conviction] This investment aligns with our risk-adjusted return targets."}
+{"audio_filename": "confident_0029.wav", "prompt_text": "[PROMPT: Read like a UX lead with inclusive assurance] The design meets all accessibility standards."}
+{"audio_filename": "confident_0030.wav", "prompt_text": "[PROMPT: Read like a risk officer with strategic foresight] We've anticipated every likely scenario."}
+{"audio_filename": "confident_0031.wav", "prompt_text": "[PROMPT: Read like a people manager with empathetic certainty] This is the right call for the team."}
+{"audio_filename": "confident_0032.wav", "prompt_text": "[PROMPT: Read like an AI researcher with technical calm] The algorithm converges reliably on the optimal solution."}
+{"audio_filename": "confident_0033.wav", "prompt_text": "[PROMPT: Read like an accountant with meticulous assurance] I've double-checked all the calculations."}
+{"audio_filename": "confident_0034.wav", "prompt_text": "[PROMPT: Read like a support lead with operational confidence] Our response time is well within SLA."}
+{"audio_filename": "confident_0035.wav", "prompt_text": "[PROMPT: Read like a cloud architect with future-ready calm] This approach scales linearly with increased demand."}
+{"audio_filename": "confident_0036.wav", "prompt_text": "[PROMPT: Read like a product owner with validated confidence] The feedback has been overwhelmingly positive."}
+{"audio_filename": "confident_0037.wav", "prompt_text": "[PROMPT: Read like a legal counsel with poised readiness] I'm comfortable presenting this to regulators."}
+{"audio_filename": "confident_0038.wav", "prompt_text": "[PROMPT: Read like a systems engineer with resilient calm] We've built in enough redundancy to handle failures."}
+{"audio_filename": "confident_0039.wav", "prompt_text": "[PROMPT: Read like an ops specialist with practical certainty] This workflow eliminates the previous bottlenecks."}
+{"audio_filename": "confident_0040.wav", "prompt_text": "[PROMPT: Read like a physician with clinical assurance] The patient is responding exactly as expected."}
+{"audio_filename": "confident_0041.wav", "prompt_text": "[PROMPT: Read like a performer with practiced calm] I've rehearsed this thoroughly—the delivery is ready."}
+{"audio_filename": "confident_0042.wav", "prompt_text": "[PROMPT: Read like a cybersecurity lead with quiet authority] Our encryption meets the highest industry standards."}
+{"audio_filename": "confident_0044.wav", "prompt_text": "[PROMPT: Read like an academic editor with scholarly poise] This manuscript meets the journal's submission criteria."}
+{"audio_filename": "confident_0045.wav", "prompt_text": "[PROMPT: Read like a safety inspector with technical confidence] The fire suppression system activates within milliseconds."}
+{"audio_filename": "confident_0046.wav", "prompt_text": "[PROMPT: Read like a corporate counsel with clear authority] The contract terms are legally enforceable as written."}
+{"audio_filename": "confident_0047.wav", "prompt_text": "[PROMPT: Read like a statistician with methodological confidence] The survey sample is representative of the population."}
+{"audio_filename": "confident_0048.wav", "prompt_text": "[PROMPT: Read like an ER physician with clinical composure] The patient's vitals are stable and within normal range."}
+{"audio_filename": "confident_0049.wav", "prompt_text": "[PROMPT: Read like a civil engineer with structural certainty] The bridge load capacity exceeds design specifications."}
+{"audio_filename": "confident_0050.wav", "prompt_text": "[PROMPT: Read like a nuclear engineer with thermal-margin assurance] The reactor coolant temperature is within safe operating limits."}
+{"audio_filename": "confident_0051.wav", "prompt_text": "[PROMPT: Read like a dam safety engineer with overtopping-prevention certainty] The dam's spillway capacity exceeds the probable maximum flood."}
+{"audio_filename": "confident_0052.wav", "prompt_text": "[PROMPT: Read like an engineering lead with technical assurance] Let's proceed with the integration plan."}
+{"audio_filename": "confident_0053.wav", "prompt_text": "[PROMPT: Read like a support director with calm command] I'll take ownership of the client escalation."}
+{"audio_filename": "confident_0054.wav", "prompt_text": "[PROMPT: Read like a solutions architect with grounded certainty] We should go with the modular architecture."}
+{"audio_filename": "confident_0055.wav", "prompt_text": "[PROMPT: Read like a program manager with composed readiness] I'll handle the stakeholder alignment meeting."}
+{"audio_filename": "confident_0057.wav", "prompt_text": "[PROMPT: Read like an R&D lead with validated calm] I'll move forward with the prototype build."}
+{"audio_filename": "confident_0058.wav", "prompt_text": "[PROMPT: Read like a deal lead with process assurance] We can proceed once legal signs off."}
+{"audio_filename": "confident_0059.wav", "prompt_text": "[PROMPT: Read like a principal engineer with quiet authority] I'll take the lead on the API redesign."}
+{"audio_filename": "confident_0060.wav", "prompt_text": "[PROMPT: Read like a solutions architect with future-ready calm] Let's choose the cloud-native approach."}
+{"audio_filename": "confident_0061.wav", "prompt_text": "[PROMPT: Read like a change manager with structured calm] I'll coordinate the cross-functional rollout."}
+{"audio_filename": "confident_0062.wav", "prompt_text": "[PROMPT: Read like a program director with evidence-based calm] We should move ahead with the pilot program."}
+{"audio_filename": "confident_0063.wav", "prompt_text": "[PROMPT: Read like a marketing VP with execution clarity] I'll finalize the go-to-market strategy today."}
+{"audio_filename": "confident_0064.wav", "prompt_text": "[PROMPT: Read like a CFO with fiscal certainty] Let's approve the budget allocation now."}
+{"audio_filename": "confident_0065.wav", "prompt_text": "[PROMPT: Read like a CISO with risk-aware calm] I'll drive the security compliance effort."}
+{"audio_filename": "confident_0066.wav", "prompt_text": "[PROMPT: Read like a hiring manager with talent certainty] We can proceed with the hire offer."}
+{"audio_filename": "confident_0067.wav", "prompt_text": "[PROMPT: Read like a tech lead with migration assurance] I'll own the migration to the new platform."}
+{"audio_filename": "confident_0069.wav", "prompt_text": "[PROMPT: Read like a data lead with quality assurance] I'll take responsibility for the data cleanup."}
+{"audio_filename": "confident_0070.wav", "prompt_text": "[PROMPT: Read like a CTO with community strategy] We should commit to the open-source release."}
+{"audio_filename": "confident_0071.wav", "prompt_text": "[PROMPT: Read like an engineering manager with learning focus] I'll lead the post-mortem analysis session."}
+{"audio_filename": "confident_0073.wav", "prompt_text": "[PROMPT: Read like a founder with narrative control] I'll manage the investor presentation prep."}
+{"audio_filename": "confident_0074.wav", "prompt_text": "[PROMPT: Read like a platform lead with sunsetting assurance] We can proceed with the feature deprecation."}
+{"audio_filename": "confident_0077.wav", "prompt_text": "[PROMPT: Read like a flight director with calm precision] The system is operating within normal parameters."}
+{"audio_filename": "confident_0078.wav", "prompt_text": "[PROMPT: Read like a QA lead with quality assurance] All tests have passed the validation suite."}
+{"audio_filename": "confident_0085.wav", "prompt_text": "[PROMPT: Read like a release manager with deployment readiness] The build pipeline is green across all branches."}
+{"audio_filename": "confident_0086.wav", "prompt_text": "[PROMPT: Read like a security architect with defensive certainty] The firewall rules have been applied successfully."}
+{"audio_filename": "confident_0087.wav", "prompt_text": "[PROMPT: Read like a cloud architect with scalable confidence] The cluster is running at 85% efficiency."}
+{"audio_filename": "confident_0088.wav", "prompt_text": "[PROMPT: Read like a data lead with migration assurance] The data migration has completed without errors."}
+{"audio_filename": "confident_0089.wav", "prompt_text": "[PROMPT: Read like an identity engineer with access assurance] The authentication service is online and responsive."}
+{"audio_filename": "confident_0090.wav", "prompt_text": "[PROMPT: Read like a facilities engineer with failover certainty] The backup generator is in standby mode."}
+{"audio_filename": "confident_0096.wav", "prompt_text": "[PROMPT: Read like a risk officer with procedural certainty] The compliance audit passed with no findings."}
+{"audio_filename": "confident_0103.wav", "prompt_text": "[PROMPT: Read like a nuclear engineer with thermal-margin assurance] The reactor coolant temperature is within safe operating limits."}
+{"audio_filename": "confident_0104.wav", "prompt_text": "[PROMPT: Read like a cryptographer with defensive confidence] The encryption key length exceeds minimum security requirements."}
+{"audio_filename": "confident_0105.wav", "prompt_text": "[PROMPT: Read like a structural engineer with load-bearing certainty] The concrete mix design exceeds 4,000 psi compressive strength."}
+{"audio_filename": "confident_0108.wav", "prompt_text": "[PROMPT: Read like a quality inspector with technical validation] The weld seam passed ultrasonic non-destructive testing."}
+{"audio_filename": "confident_0109.wav", "prompt_text": "[PROMPT: Read like a biostatistician with statistical significance] This clinical trial met its primary endpoint with p<0.01."}
+{"audio_filename": "confident_0110.wav", "prompt_text": "[PROMPT: Read like a geotechnical engineer with load-support confidence] The soil bearing capacity is 2,500 psf at foundation depth."}
+{"audio_filename": "confident_0114.wav", "prompt_text": "[PROMPT: Read like an FDA reviewer with regulatory alignment] The vaccine lot passed sterility and potency assays."}
+{"audio_filename": "confident_0117.wav", "prompt_text": "[PROMPT: Read like a seismic engineer with disaster-resilient assurance] The retrofit meets current building code requirements."}
+{"audio_filename": "confident_0118.wav", "prompt_text": "[PROMPT: Read like a cloud security architect with certified randomness] The key was generated using a FIPS 140-2 compliant RNG."}
+{"audio_filename": "confident_0120.wav", "prompt_text": "[PROMPT: Read like an aerospace QA lead with airworthiness assurance] This component passed FAA fatigue testing."}
+{"audio_filename": "impatient_0001.wav", "prompt_text": "[PROMPT: Read like a user with tech delay tension] We've been waiting for the login screen to load."}
+{"audio_filename": "impatient_0003.wav", "prompt_text": "[PROMPT: Read like a project lead with bottleneck stress] We're still missing the final approval."}
+{"audio_filename": "impatient_0005.wav", "prompt_text": "[PROMPT: Read like a facilitator with group delay] We can't start until the last person joins."}
+{"audio_filename": "impatient_0006.wav", "prompt_text": "[PROMPT: Read like a customer with delivery anxiety] The package was supposed to arrive today."}
+{"audio_filename": "impatient_0007.wav", "prompt_text": "[PROMPT: Read like a caller with service queue fatigue] I've been on hold for twenty minutes."}
+{"audio_filename": "impatient_0008.wav", "prompt_text": "[PROMPT: Read like a presenter with connection instability] The Wi-Fi keeps dropping every few minutes."}
+{"audio_filename": "impatient_0009.wav", "prompt_text": "[PROMPT: Read like a teammate with deadline pressure] I need that file before the meeting starts."}
+{"audio_filename": "impatient_0010.wav", "prompt_text": "[PROMPT: Read like a user with progress stagnation] The software update is still at 15 percent."}
+{"audio_filename": "impatient_0011.wav", "prompt_text": "[PROMPT: Read like a leader with accountability gap] I'm waiting for someone to take ownership here."}
+{"audio_filename": "impatient_0012.wav", "prompt_text": "[PROMPT: Read like an account manager with external pressure] The client expects a response by end of day."}
+{"audio_filename": "impatient_0013.wav", "prompt_text": "[PROMPT: Read like a coordinator with procedural block] We can't move forward without that signature."}
+{"audio_filename": "impatient_0014.wav", "prompt_text": "[PROMPT: Read like a passenger with transit delay] The train was scheduled to depart ten minutes ago."}
+{"audio_filename": "impatient_0015.wav", "prompt_text": "[PROMPT: Read like a chairperson with attendance lag] The meeting started five minutes ago—where is everyone?"}
+{"audio_filename": "impatient_0016.wav", "prompt_text": "[PROMPT: Read like an event planner with logistics limbo] We're still waiting for the venue confirmation."}
+{"audio_filename": "impatient_0017.wav", "prompt_text": "[PROMPT: Read like a vendor with financial uncertainty] The payment hasn't cleared yet."}
+{"audio_filename": "impatient_0018.wav", "prompt_text": "[PROMPT: Read like an executor with action dependency] I need a decision before I can proceed."}
+{"audio_filename": "impatient_0020.wav", "prompt_text": "[PROMPT: Read like an audience member with pacing fatigue] We've been stuck on this slide for too long."}
+{"audio_filename": "impatient_0021.wav", "prompt_text": "[PROMPT: Read like a locked-out user with access delay] The password reset link hasn't arrived."}
+{"audio_filename": "impatient_0024.wav", "prompt_text": "[PROMPT: Read like a traveler with information vacuum] The flight's been delayed with no new time."}
+{"audio_filename": "impatient_0025.wav", "prompt_text": "[PROMPT: Read like a patient with diagnostic limbo] I've been waiting for the test results all week."}
+{"audio_filename": "impatient_0026.wav", "prompt_text": "[PROMPT: Read like a buyer with communication silence] The vendor hasn't returned our call since Monday."}
+{"audio_filename": "impatient_0027.wav", "prompt_text": "[PROMPT: Read like a host with planning uncertainty] We're still missing two RSVPs."}
+{"audio_filename": "impatient_0028.wav", "prompt_text": "[PROMPT: Read like a user with authentication loop] The system keeps asking me to verify my identity."}
+{"audio_filename": "impatient_0029.wav", "prompt_text": "[PROMPT: Read like a creator with timeline pressure] I need that feedback before the weekend."}
+{"audio_filename": "impatient_0031.wav", "prompt_text": "[PROMPT: Read like a rider with unreliable service] The bus is ten minutes late again."}
+{"audio_filename": "impatient_0033.wav", "prompt_text": "[PROMPT: Read like a student with enrollment limbo] I'm still on the waiting list for the course."}
+{"audio_filename": "impatient_0034.wav", "prompt_text": "[PROMPT: Read like a user with functional failure] The app keeps crashing when I try to submit."}
+{"audio_filename": "impatient_0035.wav", "prompt_text": "[PROMPT: Read like an organizer with dependency stall] We can't finalize the agenda without your input."}
+{"audio_filename": "impatient_0036.wav", "prompt_text": "[PROMPT: Read like a client with broken promise] I've been waiting for the callback all afternoon."}
+{"audio_filename": "impatient_0037.wav", "prompt_text": "[PROMPT: Read like a global team with language lag] We're still waiting for the translation."}
+{"audio_filename": "impatient_0038.wav", "prompt_text": "[PROMPT: Read like a tenant with handover delay] I need the keys before I leave."}
+{"audio_filename": "impatient_0039.wav", "prompt_text": "[PROMPT: Read like a participant with time waste] The conference call hasn't started yet."}
+{"audio_filename": "impatient_0042.wav", "prompt_text": "[PROMPT: Read like a sender with radio silence] The email hasn't been acknowledged."}
+{"audio_filename": "impatient_0043.wav", "prompt_text": "[PROMPT: Read like a product manager with release block] We can't launch without the final QA sign-off."}
+{"audio_filename": "impatient_0044.wav", "prompt_text": "[PROMPT: Read like a coordinator with calendar chaos] I've been trying to schedule this for a week."}
+{"audio_filename": "impatient_0045.wav", "prompt_text": "[PROMPT: Read like a customer with perishable urgency] The grocery delivery is an hour late."}
+{"audio_filename": "impatient_0046.wav", "prompt_text": "[PROMPT: Read like an event host with program stall] We're still waiting for the guest speaker."}
+{"audio_filename": "impatient_0047.wav", "prompt_text": "[PROMPT: Read like a user with interface friction] The form won't let me proceed to the next page."}
+{"audio_filename": "impatient_0048.wav", "prompt_text": "[PROMPT: Read like an accountant with workflow block] I need the invoice before I can process payment."}
+{"audio_filename": "impatient_0049.wav", "prompt_text": "[PROMPT: Read like a remote worker with connectivity loss] The internet's been down since lunch."}
+{"audio_filename": "impatient_0051.wav", "prompt_text": "[PROMPT: Read like a lawyer with document lag] I'm still waiting for the contract draft."}
+{"audio_filename": "impatient_0053.wav", "prompt_text": "[PROMPT: Read like a consumer with financial limbo] The refund hasn't been processed yet."}
+{"audio_filename": "impatient_0055.wav", "prompt_text": "[PROMPT: Read like a parent with communication gap] The school hasn't responded to my email."}
+{"audio_filename": "impatient_0056.wav", "prompt_text": "[PROMPT: Read like a budget planner with staffing uncertainty] We're still waiting for the final headcount."}
+{"audio_filename": "impatient_0059.wav", "prompt_text": "[PROMPT: Read like a buyer with transaction urgency] I'm waiting for the confirmation email."}
+{"audio_filename": "impatient_0060.wav", "prompt_text": "[PROMPT: Read like a collaborator with deadline tension] The file hasn't uploaded completely."}
+{"audio_filename": "impatient_0061.wav", "prompt_text": "[PROMPT: Read like a stakeholder with decision pressure] They're still reviewing the proposal."}
+{"audio_filename": "impatient_0062.wav", "prompt_text": "[PROMPT: Read like a manager with timeline stress] The response is taking longer than expected."}
+{"audio_filename": "impatient_0063.wav", "prompt_text": "[PROMPT: Read like a presenter with entry urgency] I haven't received the access code."}
+{"audio_filename": "impatient_0065.wav", "prompt_text": "[PROMPT: Read like a host with coordination pressure] They haven't confirmed the time."}
+{"audio_filename": "impatient_0066.wav", "prompt_text": "[PROMPT: Read like a recipient with delivery urgency] The package is still in transit."}
+{"audio_filename": "impatient_0068.wav", "prompt_text": "[PROMPT: Read like a project lead with bottleneck stress] They haven't sent the final approval."}
+{"audio_filename": "impatient_0071.wav", "prompt_text": "[PROMPT: Read like a client with service expectation] They're still processing the request."}
+{"audio_filename": "impatient_0072.wav", "prompt_text": "[PROMPT: Read like a release manager with deadline tension] The build hasn't completed successfully."}
+{"audio_filename": "impatient_0073.wav", "prompt_text": "[PROMPT: Read like a lawyer with closing pressure] I haven't received the signed contract."}
+{"audio_filename": "impatient_0074.wav", "prompt_text": "[PROMPT: Read like a hiring lead with timeline push] The review cycle is still ongoing."}
+{"audio_filename": "impatient_0076.wav", "prompt_text": "[PROMPT: Read like a vendor with invoice pressure] The payment hasn't cleared in the system."}
+{"audio_filename": "impatient_0078.wav", "prompt_text": "[PROMPT: Read like an account lead with resolution pressure] I'll take ownership of the client escalation."}
+{"audio_filename": "impatient_0080.wav", "prompt_text": "[PROMPT: Read like a sponsor with decision fatigue] I'll handle the stakeholder alignment meeting."}
+{"audio_filename": "impatient_0086.wav", "prompt_text": "[PROMPT: Read like a sponsor with adoption pressure] I'll coordinate the cross-functional rollout."}
+{"audio_filename": "impatient_0089.wav", "prompt_text": "[PROMPT: Read like a director with spend pressure] Let's approve the budget allocation now."}
+{"audio_filename": "impatient_0091.wav", "prompt_text": "[PROMPT: Read like a product owner with legacy fatigue] I'll own the migration to the new platform."}
+{"audio_filename": "impatient_0094.wav", "prompt_text": "[PROMPT: Read like a evangelist with adoption urgency] We should commit to the open-source release."}
+{"audio_filename": "impatient_0096.wav", "prompt_text": "[PROMPT: Read like a product lead with insight delay] Let's move forward with the A/B test setup."}
+{"audio_filename": "impatient_0102.wav", "prompt_text": "[PROMPT: Read like a customer with service stagnation] My support ticket has been queued for three days."}
+{"audio_filename": "impatient_0103.wav", "prompt_text": "[PROMPT: Read like a caller with queue fatigue] The system keeps putting me on hold with no agent."}
+{"audio_filename": "impatient_0104.wav", "prompt_text": "[PROMPT: Read like an engineer with release pressure] The deployment is stuck in 'standby' mode again."}
+{"audio_filename": "impatient_0105.wav", "prompt_text": "[PROMPT: Read like a user with authentication frustration] I've retried the login five times with no success."}
+{"audio_filename": "impatient_0107.wav", "prompt_text": "[PROMPT: Read like a buyer with financial limbo] The refund status hasn't updated in 72 hours."}
+{"audio_filename": "impatient_0108.wav", "prompt_text": "[PROMPT: Read like a traveler with bureaucratic stall] The visa appointment is still 'pending confirmation.'"}
+{"audio_filename": "impatient_0110.wav", "prompt_text": "[PROMPT: Read like a passenger with departure uncertainty] The flight gate hasn't been announced 20 minutes before boarding."}
+{"audio_filename": "impatient_0111.wav", "prompt_text": "[PROMPT: Read like a product owner with change fatigue] Let's lock the scope before another change request comes in."}
+{"audio_filename": "impatient_0112.wav", "prompt_text": "[PROMPT: Read like a dev lead with merge urgency] I'll push the PR through if no one reviews it by noon."}
+{"audio_filename": "impatient_0114.wav", "prompt_text": "[PROMPT: Read like a lawyer with closing fatigue] I'll finalize the contract today—no more revisions."}
+{"audio_filename": "impatient_0116.wav", "prompt_text": "[PROMPT: Read like a CEO with market urgency] I'll move the launch up—if engineering can keep pace."}
+{"audio_filename": "impatient_0117.wav", "prompt_text": "[PROMPT: Read like a director with meeting fatigue] We should cut the discussion and go with option B now."}
+{"audio_filename": "impatient_0118.wav", "prompt_text": "[PROMPT: Read like a sponsor with bottleneck frustration] I'll bypass the committee and get executive sign-off directly."}
+{"audio_filename": "impatient_0120.wav", "prompt_text": "[PROMPT: Read like an incident commander with escalation stress] I'll override the warning and proceed—we're out of time."}
+{"audio_filename": "nervous_0002.wav", "prompt_text": "[PROMPT: Read like a guest with quiet uncertainty] I hope I connected to the right Wi-Fi network."}
+{"audio_filename": "nervous_0003.wav", "prompt_text": "[PROMPT: Read like a speaker with fidgety preparation] Is it okay if I go over my notes one more time?"}
+{"audio_filename": "nervous_0004.wav", "prompt_text": "[PROMPT: Read like a visitor with sudden panic] I think I might have left my ID in the car."}
+{"audio_filename": "nervous_0005.wav", "prompt_text": "[PROMPT: Read like a newcomer with social hesitation] Do you mind if I sit here... or is this taken?"}
+{"audio_filename": "nervous_0006.wav", "prompt_text": "[PROMPT: Read like a junior writer with self-doubt] I wasn't sure if I should include that section."}
+{"audio_filename": "nervous_0007.wav", "prompt_text": "[PROMPT: Read like a presenter with tech anxiety] Um, the link might be expired—let me check."}
+{"audio_filename": "nervous_0008.wav", "prompt_text": "[PROMPT: Read like a trainee with shaky admission] I've never actually done this live before."}
+{"audio_filename": "nervous_0009.wav", "prompt_text": "[PROMPT: Read like someone overwhelmed with quiet stress] Sorry, I just need a moment to collect my thoughts."}
+{"audio_filename": "nervous_0010.wav", "prompt_text": "[PROMPT: Read like an applicant with last-minute worry] Was I supposed to bring a copy of the form?"}
+{"audio_filename": "nervous_0011.wav", "prompt_text": "[PROMPT: Read like a driver with navigational doubt] I hope I didn't miss the turnoff back there."}
+{"audio_filename": "nervous_0012.wav", "prompt_text": "[PROMPT: Read like a new hire with cautious tone] This is my first time using this software live."}
+{"audio_filename": "nervous_0013.wav", "prompt_text": "[PROMPT: Read like a remote participant with digital confusion] I think I might be in the wrong breakout room."}
+{"audio_filename": "nervous_0015.wav", "prompt_text": "[PROMPT: Read like a virtual speaker with audio anxiety] I'm not sure if my mic is working properly."}
+{"audio_filename": "nervous_0016.wav", "prompt_text": "[PROMPT: Read like a test-taker with second-guessing] Is it too late to change my answer?"}
+{"audio_filename": "nervous_0017.wav", "prompt_text": "[PROMPT: Read like a submitter with trailing doubt] I hope the file uploaded correctly..."}
+{"audio_filename": "nervous_0018.wav", "prompt_text": "[PROMPT: Read like a flustered presenter with quiet panic] I lost track of which slide we're on."}
+{"audio_filename": "nervous_0019.wav", "prompt_text": "[PROMPT: Read like a remote worker with privacy worry] I think my camera's still on—can you see me?"}
+{"audio_filename": "nervous_0020.wav", "prompt_text": "[PROMPT: Read like an interviewee with cautious reply] I'm not sure I understood the question fully."}
+{"audio_filename": "nervous_0021.wav", "prompt_text": "[PROMPT: Read like a collaborator with silent dread] I'm not sure if I saved the latest version."}
+{"audio_filename": "nervous_0022.wav", "prompt_text": "[PROMPT: Read like a participant with unprepared shock] I wasn't expecting to go first..."}
+{"audio_filename": "nervous_0023.wav", "prompt_text": "[PROMPT: Read like a student with quiet realization] I think I might have misread the instructions."}
+{"audio_filename": "nervous_0024.wav", "prompt_text": "[PROMPT: Read like a remote speaker with connection fear] Can you hear me okay, or is it cutting out?"}
+{"audio_filename": "nervous_0025.wav", "prompt_text": "[PROMPT: Read like a sender with polite anxiety] I hope I spelled your name right in the email."}
+{"audio_filename": "nervous_0026.wav", "prompt_text": "[PROMPT: Read like a visitor with directional hesitation] I'm not sure if this is the right department."}
+{"audio_filename": "nervous_0027.wav", "prompt_text": "[PROMPT: Read like a Zoom newbie with click anxiety] Did I press the right button to join?"}
+{"audio_filename": "nervous_0028.wav", "prompt_text": "[PROMPT: Read like a cautious participant with soft tone] Is it okay to ask a clarifying question now?"}
+{"audio_filename": "nervous_0029.wav", "prompt_text": "[PROMPT: Read like a commuter with guilt-tinged delay] I think I might be running a little late..."}
+{"audio_filename": "nervous_0030.wav", "prompt_text": "[PROMPT: Read like an employee with access anxiety] I'm not sure if I have the right permissions."}
+{"audio_filename": "nervous_0031.wav", "prompt_text": "[PROMPT: Read like a caller with polite intrusion] I hope I didn't interrupt anything important."}
+{"audio_filename": "nervous_0032.wav", "prompt_text": "[PROMPT: Read like a remote worker with audio self-check] Is this mic picking up background noise?"}
+{"audio_filename": "nervous_0033.wav", "prompt_text": "[PROMPT: Read like a visitor with doorway hesitation] I wasn't sure if I should knock or just walk in."}
+{"audio_filename": "nervous_0034.wav", "prompt_text": "[PROMPT: Read like an intern with document doubt] I think I might have used the wrong template."}
+{"audio_filename": "nervous_0035.wav", "prompt_text": "[PROMPT: Read like a speaker with post-slip worry] I hope I didn't mispronounce that name earlier."}
+{"audio_filename": "nervous_0036.wav", "prompt_text": "[PROMPT: Read like a job candidate with elevator doubt] I'm not sure if this is the right floor."}
+{"audio_filename": "nervous_0037.wav", "prompt_text": "[PROMPT: Read like a remote attendee with audio panic] Did I remember to mute myself just now?"}
+{"audio_filename": "nervous_0038.wav", "prompt_text": "[PROMPT: Read like a sender with email dread] I think I might have sent it to the wrong person."}
+{"audio_filename": "nervous_0039.wav", "prompt_text": "[PROMPT: Read like a participant with permission anxiety] Is it okay to take notes during this session?"}
+{"audio_filename": "nervous_0040.wav", "prompt_text": "[PROMPT: Read like an interviewee with length uncertainty] I wasn't sure how long my answer should be."}
+{"audio_filename": "nervous_0041.wav", "prompt_text": "[PROMPT: Read like a virtual speaker with visual worry] I hope the lighting isn't too harsh on camera."}
+{"audio_filename": "nervous_0042.wav", "prompt_text": "[PROMPT: Read like a user with login doubt] Was that the correct password format?"}
+{"audio_filename": "nervous_0043.wav", "prompt_text": "[PROMPT: Read like someone flustered with physical discomfort] I think it's just me, but I'm feeling really warm."}
+{"audio_filename": "nervous_0044.wav", "prompt_text": "[PROMPT: Read like a caller with title uncertainty] I wasn't sure whether to address you as Dr. or Ms."}
+{"audio_filename": "nervous_0045.wav", "prompt_text": "[PROMPT: Read like a meeting attendee with silent fear] I hope I didn't leave my phone on vibrate."}
+{"audio_filename": "nervous_0046.wav", "prompt_text": "[PROMPT: Read like a user with navigation panic] I think I might have clicked the wrong link."}
+{"audio_filename": "nervous_0047.wav", "prompt_text": "[PROMPT: Read like a sender with attachment anxiety] Did I attach the right file to the email?"}
+{"audio_filename": "nervous_0048.wav", "prompt_text": "[PROMPT: Read like a speaker with volume insecurity] I hope I didn't sound too quiet just now."}
+{"audio_filename": "nervous_0049.wav", "prompt_text": "[PROMPT: Read like a speaker with wording stress] I think I might have used the wrong term in that sentence."}
+{"audio_filename": "nervous_0050.wav", "prompt_text": "[PROMPT: Read like a learner with linguistic insecurity] I'm not sure if I'm pronouncing this correctly."}
+{"audio_filename": "nervous_0051.wav", "prompt_text": "[PROMPT: Read like a user with action uncertainty] Did I press 'submit' or just 'save draft'?"}
+{"audio_filename": "nervous_0052.wav", "prompt_text": "[PROMPT: Read like a job candidate with anxious checking] They haven't replied yet."}
+{"audio_filename": "nervous_0053.wav", "prompt_text": "[PROMPT: Read like a user with connection anxiety] The update is still downloading."}
+{"audio_filename": "nervous_0054.wav", "prompt_text": "[PROMPT: Read like an applicant with silent dread] I'm waiting for the confirmation email."}
+{"audio_filename": "nervous_0055.wav", "prompt_text": "[PROMPT: Read like a submitter with silent panic] The file hasn't uploaded completely."}
+{"audio_filename": "nervous_0057.wav", "prompt_text": "[PROMPT: Read like a participant with quiet worry] The response is taking longer than expected."}
+{"audio_filename": "nervous_0060.wav", "prompt_text": "[PROMPT: Read like a commuter with scheduling doubt] They haven't confirmed the time."}
+{"audio_filename": "nervous_0061.wav", "prompt_text": "[PROMPT: Read like a buyer with perishable worry] The package is still in transit."}
+{"audio_filename": "nervous_0062.wav", "prompt_text": "[PROMPT: Read like an admin with silent worry] The backup is still in progress."}
+{"audio_filename": "nervous_0063.wav", "prompt_text": "[PROMPT: Read like a vendor with quiet anxiety] They haven't sent the final approval."}
+{"audio_filename": "nervous_0064.wav", "prompt_text": "[PROMPT: Read like a patient with diagnostic dread] I'm still waiting for the test results."}
+{"audio_filename": "nervous_0065.wav", "prompt_text": "[PROMPT: Read like a remote worker with link anxiety] The connection hasn't been established yet."}
+{"audio_filename": "nervous_0066.wav", "prompt_text": "[PROMPT: Read like an applicant with outcome fear] They're still processing the request."}
+{"audio_filename": "nervous_0067.wav", "prompt_text": "[PROMPT: Read like a junior dev with silent panic] The build hasn't completed successfully."}
+{"audio_filename": "nervous_0068.wav", "prompt_text": "[PROMPT: Read like a freelancer with payment anxiety] I haven't received the signed contract."}
+{"audio_filename": "nervous_0069.wav", "prompt_text": "[PROMPT: Read like a candidate with quiet stress] The review cycle is still ongoing."}
+{"audio_filename": "nervous_0073.wav", "prompt_text": "[PROMPT: Read like a junior with hesitant gratitude] Thanks for staying late to help."}
+{"audio_filename": "nervous_0074.wav", "prompt_text": "[PROMPT: Read like a recipient with quiet relief] You brought the report after all."}
+{"audio_filename": "nervous_0075.wav", "prompt_text": "[PROMPT: Read like a subordinate with anxious apology] Sorry I missed your call earlier."}
+{"audio_filename": "nervous_0076.wav", "prompt_text": "[PROMPT: Read like a temp with hesitant agreement] Sure, I can cover your shift."}
+{"audio_filename": "nervous_0077.wav", "prompt_text": "[PROMPT: Read like a latecomer with quiet apology] Oh, you joined the meeting after all."}
+{"audio_filename": "nervous_0079.wav", "prompt_text": "[PROMPT: Read like an organizer with quiet relief] You stayed for the whole event—thanks."}
+{"audio_filename": "nervous_0080.wav", "prompt_text": "[PROMPT: Read like a newcomer with embarrassed pause] Sorry, I didn't catch your name."}
+{"audio_filename": "nervous_0081.wav", "prompt_text": "[PROMPT: Read like a shy attendee with soft praise] Oh, you brought snacks—how thoughtful."}
+{"audio_filename": "nervous_0082.wav", "prompt_text": "[PROMPT: Read like a junior with self-doubt] Thanks for the feedback on the draft."}
+{"audio_filename": "nervous_0084.wav", "prompt_text": "[PROMPT: Read like a newbie with anxious withdrawal] Sorry, I'll step out for this part."}
+{"audio_filename": "nervous_0085.wav", "prompt_text": "[PROMPT: Read like a remote worker with social hesitation] Oh, you came to the team lunch."}
+{"audio_filename": "nervous_0086.wav", "prompt_text": "[PROMPT: Read like a junior with hesitant offer] Sure, I'll take notes for you."}
+{"audio_filename": "nervous_0087.wav", "prompt_text": "[PROMPT: Read like a stranger with quiet thanks] Thanks for holding the door."}
+{"audio_filename": "nervous_0088.wav", "prompt_text": "[PROMPT: Read like an organizer with soft relief] You helped with the setup—really appreciate it."}
+{"audio_filename": "nervous_0089.wav", "prompt_text": "[PROMPT: Read like a shy member with tentative offer] Fine, I'll go first if no one else will."}
+{"audio_filename": "nervous_0090.wav", "prompt_text": "[PROMPT: Read like a junior with anxious admission] Sorry, I forgot to mention that earlier."}
+{"audio_filename": "nervous_0092.wav", "prompt_text": "[PROMPT: Read like a junior dev with silent relief] All tests have passed the validation suite."}
+{"audio_filename": "nervous_0093.wav", "prompt_text": "[PROMPT: Read like a remote worker with connection anxiety] The network is stable and responsive."}
+{"audio_filename": "nervous_0094.wav", "prompt_text": "[PROMPT: Read like a data owner with silent worry] The database is fully backed up."}
+{"audio_filename": "nervous_0102.wav", "prompt_text": "[PROMPT: Read like a business analyst with silent relief] The data migration has completed without errors."}
+{"audio_filename": "nervous_0103.wav", "prompt_text": "[PROMPT: Read like a locked-out user with quiet hope] The authentication service is online and responsive."}
+{"audio_filename": "nervous_0104.wav", "prompt_text": "[PROMPT: Read like a site manager with storm anxiety] The backup generator is in standby mode."}
+{"audio_filename": "nervous_0105.wav", "prompt_text": "[PROMPT: Read like a dev with quiet monitoring] The certificate is valid for another 90 days."}
+{"audio_filename": "nervous_0107.wav", "prompt_text": "[PROMPT: Read like a locked-out user with quiet hope] The user permissions have been synchronized."}
+{"audio_filename": "nervous_0109.wav", "prompt_text": "[PROMPT: Read like a stakeholder with quiet relief] The incident has been resolved and closed."}
+{"audio_filename": "nervous_0116.wav", "prompt_text": "[PROMPT: Read like a new presenter with breathy uncertainty] Is it working yet…? Can you see my screen?"}
+{"audio_filename": "nervous_0117.wav", "prompt_text": "[PROMPT: Read like a job candidate with hesitant self-check] Was that the correct way to address the panel?"}
+{"audio_filename": "nervous_0118.wav", "prompt_text": "[PROMPT: Read like a remote attendee with audio anxiety] Did I remember to mute myself just now?"}
+{"audio_filename": "nervous_0119.wav", "prompt_text": "[PROMPT: Read like a first-time speaker with vocal insecurity] I hope my voice doesn't crack during the intro."}
+{"audio_filename": "nervous_0120.wav", "prompt_text": "[PROMPT: Read like a student with quiet realization] I think I might have misread the instructions."}
+{"audio_filename": "neutral_0001.wav", "prompt_text": "[PROMPT: Read like a weather station with factual tone] The current temperature is 22 degrees Celsius."}
+{"audio_filename": "neutral_0002.wav", "prompt_text": "[PROMPT: Read like a kiosk with clear enunciation] Your order number is 84729."}
+{"audio_filename": "neutral_0003.wav", "prompt_text": "[PROMPT: Read like a system dialog with even cadence] The file size is 3.2 megabytes."}
+{"audio_filename": "neutral_0005.wav", "prompt_text": "[PROMPT: Read like a calendar alert with precise timing] Your appointment is scheduled for Thursday at 2 PM."}
+{"audio_filename": "neutral_0006.wav", "prompt_text": "[PROMPT: Read like a file manager with timestamp accuracy] The document was last modified on October 15."}
+{"audio_filename": "neutral_0007.wav", "prompt_text": "[PROMPT: Read like an office directory with location clarity] The meeting room is Conference B."}
+{"audio_filename": "neutral_0008.wav", "prompt_text": "[PROMPT: Read like a settings menu with version precision] The software version is 4.1.7."}
+{"audio_filename": "neutral_0009.wav", "prompt_text": "[PROMPT: Read like a payment terminal with numeric clarity] The total due is $42.50."}
+{"audio_filename": "neutral_0010.wav", "prompt_text": "[PROMPT: Read like a transit display with time accuracy] The next bus arrives in 6 minutes."}
+{"audio_filename": "neutral_0011.wav", "prompt_text": "[PROMPT: Read like a login screen with identifier precision] Your user ID is JX9382."}
+{"audio_filename": "neutral_0012.wav", "prompt_text": "[PROMPT: Read like a printer status with count accuracy] The document has 14 pages."}
+{"audio_filename": "neutral_0013.wav", "prompt_text": "[PROMPT: Read like a monitoring dashboard with status clarity] The server is currently online."}
+{"audio_filename": "neutral_0014.wav", "prompt_text": "[PROMPT: Read like an event reminder with time precision] The event starts at 6:30 PM local time."}
+{"audio_filename": "neutral_0015.wav", "prompt_text": "[PROMPT: Read like a form validator with rule clarity] The password must be at least 8 characters."}
+{"audio_filename": "neutral_0016.wav", "prompt_text": "[PROMPT: Read like an inventory system with availability status] The item is in stock and ready to ship."}
+{"audio_filename": "neutral_0018.wav", "prompt_text": "[PROMPT: Read like a browser notification with process clarity] The download will begin automatically."}
+{"audio_filename": "neutral_0019.wav", "prompt_text": "[PROMPT: Read like a Zoom prompt with digit grouping] The meeting ID is 928 471 0365."}
+{"audio_filename": "neutral_0020.wav", "prompt_text": "[PROMPT: Read like a clock announcement with time precision] The current time is 3:42 PM."}
+{"audio_filename": "neutral_0024.wav", "prompt_text": "[PROMPT: Read like an upload tool with limit precision] The maximum file size is 10 megabytes."}
+{"audio_filename": "neutral_0025.wav", "prompt_text": "[PROMPT: Read like a preferences panel with state clarity] The default setting is enabled."}
+{"audio_filename": "neutral_0026.wav", "prompt_text": "[PROMPT: Read like a diagnostics tool with status report] The network connection is stable."}
+{"audio_filename": "neutral_0027.wav", "prompt_text": "[PROMPT: Read like a confirmation message with outcome clarity] The form has been submitted successfully."}
+{"audio_filename": "neutral_0028.wav", "prompt_text": "[PROMPT: Read like an environmental sensor with reading accuracy] The humidity level is 45 percent."}
+{"audio_filename": "neutral_0029.wav", "prompt_text": "[PROMPT: Read like a settings panel with zone clarity] The time zone is Pacific Standard Time."}
+{"audio_filename": "neutral_0030.wav", "prompt_text": "[PROMPT: Read like a file explorer with type accuracy] The file extension is .json."}
+{"audio_filename": "neutral_0037.wav", "prompt_text": "[PROMPT: Read like a system status with progress report] The update is still downloading."}
+{"audio_filename": "neutral_0039.wav", "prompt_text": "[PROMPT: Read like a progress bar with status accuracy] The file hasn't uploaded completely."}
+{"audio_filename": "neutral_0043.wav", "prompt_text": "[PROMPT: Read like a calendar alert with time fact] The meeting hasn't started yet."}
+{"audio_filename": "neutral_0046.wav", "prompt_text": "[PROMPT: Read like a status monitor with progress clarity] The backup is still in progress."}
+{"audio_filename": "neutral_0048.wav", "prompt_text": "[PROMPT: Read like a medical system with result status] I'm still waiting for the test results."}
+{"audio_filename": "neutral_0050.wav", "prompt_text": "[PROMPT: Read like a queue manager with stage update] They're still processing the request."}
+{"audio_filename": "neutral_0058.wav", "prompt_text": "[PROMPT: Read like a calendar invite with role clarity] I'll handle the stakeholder alignment meeting."}
+{"audio_filename": "neutral_0061.wav", "prompt_text": "[PROMPT: Read like a workflow system with dependency clarity] We can proceed once legal signs off."}
+{"audio_filename": "neutral_0062.wav", "prompt_text": "[PROMPT: Read like a Jira ticket with owner assignment] I'll take the lead on the API redesign."}
+{"audio_filename": "neutral_0063.wav", "prompt_text": "[PROMPT: Read like a tech review with option summary] Let's choose the cloud-native approach."}
+{"audio_filename": "neutral_0064.wav", "prompt_text": "[PROMPT: Read like a Gantt chart with dependency clarity] I'll coordinate the cross-functional rollout."}
+{"audio_filename": "neutral_0065.wav", "prompt_text": "[PROMPT: Read like a grant tracker with phase status] We should move ahead with the pilot program."}
+{"audio_filename": "neutral_0066.wav", "prompt_text": "[PROMPT: Read like a plan doc with completion notice] I'll finalize the go-to-market strategy today."}
+{"audio_filename": "neutral_0067.wav", "prompt_text": "[PROMPT: Read like an ERP system with approval status] Let's approve the budget allocation now."}
+{"audio_filename": "neutral_0069.wav", "prompt_text": "[PROMPT: Read like a roadmap with owner clarity] I'll own the migration to the new platform."}
+{"audio_filename": "neutral_0072.wav", "prompt_text": "[PROMPT: Read like a release plan with milestone clarity] We should commit to the open-source release."}
+{"audio_filename": "neutral_0073.wav", "prompt_text": "[PROMPT: Read like a calendar invite with meeting purpose] I'll lead the post-mortem analysis session."}
+{"audio_filename": "neutral_0075.wav", "prompt_text": "[PROMPT: Read like a pitch tracker with task assignment] I'll manage the investor presentation prep."}
+{"audio_filename": "neutral_0079.wav", "prompt_text": "[PROMPT: Read like a barista with order confirmation] Oh, you remembered my coffee order."}
+{"audio_filename": "neutral_0083.wav", "prompt_text": "[PROMPT: Read like a schedule update with assignment clarity] Sure, I can cover your shift."}
+{"audio_filename": "neutral_0084.wav", "prompt_text": "[PROMPT: Read like a attendance tracker with join time] Oh, you joined the meeting after all."}
+{"audio_filename": "neutral_0086.wav", "prompt_text": "[PROMPT: Read like a sign-out sheet with attendance record] You stayed for the whole event—thanks."}
+{"audio_filename": "neutral_0087.wav", "prompt_text": "[PROMPT: Read like an intake form with field reminder] Sorry, I didn't catch your name."}
+{"audio_filename": "neutral_0088.wav", "prompt_text": "[PROMPT: Read like a kitchen log with contribution note] Oh, you brought snacks—how thoughtful."}
+{"audio_filename": "neutral_0089.wav", "prompt_text": "[PROMPT: Read like a version control with edit summary] Thanks for the feedback on the draft."}
+{"audio_filename": "neutral_0090.wav", "prompt_text": "[PROMPT: Read like a care log with task completion] You remembered to water the plants—great."}
+{"audio_filename": "neutral_0091.wav", "prompt_text": "[PROMPT: Read like a meeting note with status update] Sorry, I'll step out for this part."}
+{"audio_filename": "neutral_0092.wav", "prompt_text": "[PROMPT: Read like a headcount with attendance clarity] Oh, you came to the team lunch."}
+{"audio_filename": "neutral_0093.wav", "prompt_text": "[PROMPT: Read like a shared doc with role assignment] Sure, I'll take notes for you."}
+{"audio_filename": "neutral_0096.wav", "prompt_text": "[PROMPT: Read like a agenda with speaker order] Fine, I'll go first if no one else will."}
+{"audio_filename": "neutral_0097.wav", "prompt_text": "[PROMPT: Read like a visitor log with pet notice] Oh, you brought your dog—how nice."}
+{"audio_filename": "neutral_0098.wav", "prompt_text": "[PROMPT: Read like a meeting minutes with addendum] Sorry, I forgot to mention that earlier."}
+{"audio_filename": "neutral_0104.wav", "prompt_text": "[PROMPT: Read like a scanner report with finding summary] The security scan has completed with no critical issues."}
+{"audio_filename": "neutral_0106.wav", "prompt_text": "[PROMPT: Read like a monitor with waveform accuracy] The patient's vitals are stable and normal."}
+{"audio_filename": "neutral_0107.wav", "prompt_text": "[PROMPT: Read like a status board with color accuracy] The build pipeline is green across all branches."}
+{"audio_filename": "neutral_0109.wav", "prompt_text": "[PROMPT: Read like a health probe with latency clarity] The authentication service is online and responsive."}
+{"audio_filename": "neutral_0110.wav", "prompt_text": "[PROMPT: Read like a SCADA system with state clarity] The backup generator is in standby mode."}
+{"audio_filename": "neutral_0112.wav", "prompt_text": "[PROMPT: Read like a control plane with status clarity] The container orchestration is functioning as designed."}
+{"audio_filename": "neutral_0113.wav", "prompt_text": "[PROMPT: Read like a metrics dashboard with hit ratio clarity] The CDN cache is warm and serving assets."}
+{"audio_filename": "neutral_0116.wav", "prompt_text": "[PROMPT: Read like a metrics feed with lag clarity] The database replication is in sync across regions."}
+{"audio_filename": "neutral_0117.wav", "prompt_text": "[PROMPT: Read like a config system with percentage accuracy] The feature flag is enabled for 10% of users."}
+{"audio_filename": "passionate_0001.wav", "prompt_text": "[PROMPT: Read like an educator with moral conviction] Every child deserves access to quality education."}
+{"audio_filename": "passionate_0002.wav", "prompt_text": "[PROMPT: Read like an activist with urgent clarity] Clean water is a human right, not a privilege."}
+{"audio_filename": "passionate_0003.wav", "prompt_text": "[PROMPT: Read like a biologist with planetary concern] Biodiversity isn't just nature—it's our survival."}
+{"audio_filename": "passionate_0004.wav", "prompt_text": "[PROMPT: Read like a policy advocate with moral clarity] Housing is a basic human need, not a commodity."}
+{"audio_filename": "passionate_0005.wav", "prompt_text": "[PROMPT: Read like a composer with soulful belief] Music has the power to heal and unite."}
+{"audio_filename": "passionate_0006.wav", "prompt_text": "[PROMPT: Read like a privacy researcher with ethical fire] Data privacy is fundamental to human dignity."}
+{"audio_filename": "passionate_0007.wav", "prompt_text": "[PROMPT: Read like an architect with inclusive vision] Universal design creates a world that includes everyone."}
+{"audio_filename": "passionate_0008.wav", "prompt_text": "[PROMPT: Read like a historian with narrative justice] History isn't just facts—it's whose story gets told."}
+{"audio_filename": "passionate_0009.wav", "prompt_text": "[PROMPT: Read like a public health worker with scientific pride] Vaccines are one of humanity's greatest achievements."}
+{"audio_filename": "passionate_0010.wav", "prompt_text": "[PROMPT: Read like a software lead with ethical rigor] Every line of code should reflect our values."}
+{"audio_filename": "passionate_0011.wav", "prompt_text": "[PROMPT: Read like a principal with deep reverence] Teachers shape the future, one student at a time."}
+{"audio_filename": "passionate_0012.wav", "prompt_text": "[PROMPT: Read like a labor organizer with unwavering stance] Fair wages aren't optional—they're justice."}
+{"audio_filename": "passionate_0013.wav", "prompt_text": "[PROMPT: Read like a marine biologist with alarmed urgency] Coral reefs are dying—and with them, entire ecosystems."}
+{"audio_filename": "passionate_0014.wav", "prompt_text": "[PROMPT: Read like an AI auditor with vigilant care] Algorithms must be audited for bias, always."}
+{"audio_filename": "passionate_0016.wav", "prompt_text": "[PROMPT: Read like a writer with lyrical conviction] Poetry captures truths that data cannot."}
+{"audio_filename": "passionate_0017.wav", "prompt_text": "[PROMPT: Read like a pediatrician with protective urgency] Childhood vaccination protects the most vulnerable among us."}
+{"audio_filename": "passionate_0018.wav", "prompt_text": "[PROMPT: Read like a conservationist with ecological vision] Wildlife corridors are lifelines for biodiversity."}
+{"audio_filename": "passionate_0019.wav", "prompt_text": "[PROMPT: Read like a special educator with inclusive joy] Every student learns differently—and that's beautiful."}
+{"audio_filename": "passionate_0020.wav", "prompt_text": "[PROMPT: Read like a midwife with fierce compassion] Maternal health is a measure of societal care."}
+{"audio_filename": "passionate_0021.wav", "prompt_text": "[PROMPT: Read like a social entrepreneur with alternative vision] Worker cooperatives build economic democracy."}
+{"audio_filename": "passionate_0022.wav", "prompt_text": "[PROMPT: Read like a youth activist with intergenerational urgency] Climate justice means centering frontline communities."}
+{"audio_filename": "passionate_0023.wav", "prompt_text": "[PROMPT: Read like an assistive tech designer with empowering drive] Accessible technology unlocks human potential."}
+{"audio_filename": "passionate_0025.wav", "prompt_text": "[PROMPT: Read like a resettlement officer with humanistic clarity] Refugees bring resilience, skill, and hope."}
+{"audio_filename": "passionate_0026.wav", "prompt_text": "[PROMPT: Read like a landscape architect with social equity lens] Public parks are democratic spaces for all."}
+{"audio_filename": "passionate_0027.wav", "prompt_text": "[PROMPT: Read like a tech leader with inclusive imperative] Ethical AI starts with diverse teams at the table."}
+{"audio_filename": "passionate_0028.wav", "prompt_text": "[PROMPT: Read like an environmental justice advocate with community voice] Clean air is not a luxury—it's a right."}
+{"audio_filename": "passionate_0029.wav", "prompt_text": "[PROMPT: Read like an oral historian with narrative power] Storytelling preserves memory and builds empathy."}
+{"audio_filename": "passionate_0030.wav", "prompt_text": "[PROMPT: Read like a policy analyst with systemic insight] Affordable childcare enables gender equity."}
+{"audio_filename": "passionate_0031.wav", "prompt_text": "[PROMPT: Read like an entomologist with ecological awe] Bees are tiny guardians of our food system."}
+{"audio_filename": "passionate_0032.wav", "prompt_text": "[PROMPT: Read like a public health director with deep respect] Community health workers are unsung heroes."}
+{"audio_filename": "passionate_0033.wav", "prompt_text": "[PROMPT: Read like a librarian with representation mission] Every child should see themselves in books."}
+{"audio_filename": "passionate_0034.wav", "prompt_text": "[PROMPT: Read like a career coach with transformative belief] Mentorship changes trajectories—and lives."}
+{"audio_filename": "passionate_0036.wav", "prompt_text": "[PROMPT: Read like a food justice advocate with hands-on hope] Urban farming reconnects people to their food."}
+{"audio_filename": "passionate_0038.wav", "prompt_text": "[PROMPT: Read like an urban designer with participatory ethos] Community-led design creates spaces people love."}
+{"audio_filename": "passionate_0039.wav", "prompt_text": "[PROMPT: Read like a civil rights lawyer with unwavering focus] Voting rights are the bedrock of democracy."}
+{"audio_filename": "passionate_0040.wav", "prompt_text": "[PROMPT: Read like a marine conservationist with hopeful urgency] Ocean plastic is a solvable crisis—if we act."}
+{"audio_filename": "passionate_0041.wav", "prompt_text": "[PROMPT: Read like an economist with evidence-based passion] Early childhood education yields lifelong returns."}
+{"audio_filename": "passionate_0044.wav", "prompt_text": "[PROMPT: Read like a counselor with lived-experience respect] Peer support saves lives in mental health crises."}
+{"audio_filename": "passionate_0046.wav", "prompt_text": "[PROMPT: Read like an architect with ecological integration] Green roofs cool cities and support pollinators."}
+{"audio_filename": "passionate_0048.wav", "prompt_text": "[PROMPT: Read like a physician with systemic advocacy] Universal healthcare is a moral imperative."}
+{"audio_filename": "passionate_0050.wav", "prompt_text": "[PROMPT: Read like a farmer with restorative practice] Regenerative agriculture heals soil and climate."}
+{"audio_filename": "passionate_0051.wav", "prompt_text": "[PROMPT: Read like a muralist with communal vision] Public art transforms spaces into shared stories."}
+{"audio_filename": "passionate_0053.wav", "prompt_text": "[PROMPT: Read like a product visionary with urgent conviction] Let's proceed with the integration plan."}
+{"audio_filename": "passionate_0054.wav", "prompt_text": "[PROMPT: Read like a customer advocate with moral urgency] I'll take ownership of the client escalation."}
+{"audio_filename": "passionate_0055.wav", "prompt_text": "[PROMPT: Read like an open-source advocate with community vision] We should go with the modular architecture."}
+{"audio_filename": "passionate_0057.wav", "prompt_text": "[PROMPT: Read like a founder with market urgency] Let's commit to the Q3 launch date."}
+{"audio_filename": "passionate_0061.wav", "prompt_text": "[PROMPT: Read like a transformation lead with cultural urgency] I'll coordinate the cross-functional rollout."}
+{"audio_filename": "passionate_0062.wav", "prompt_text": "[PROMPT: Read like a social innovator with impact drive] We should move ahead with the pilot program."}
+{"audio_filename": "passionate_0063.wav", "prompt_text": "[PROMPT: Read like a brand builder with audience conviction] I'll finalize the go-to-market strategy today."}
+{"audio_filename": "passionate_0064.wav", "prompt_text": "[PROMPT: Read like a program lead with mission justification] Let's approve the budget allocation now."}
+{"audio_filename": "passionate_0074.wav", "prompt_text": "[PROMPT: Read like an engineer with tech-debt justice] We can proceed with the feature deprecation."}
+{"audio_filename": "passionate_0078.wav", "prompt_text": "[PROMPT: Read like an AI ethicist with principled drive] Let's commit to building technology that serves humanity first."}
+{"audio_filename": "passionate_0079.wav", "prompt_text": "[PROMPT: Read like an education activist with unwavering stance] I'll fight to ensure every student has a qualified teacher."}
+{"audio_filename": "passionate_0080.wav", "prompt_text": "[PROMPT: Read like a climate leader with intergenerational conviction] We must stand by our commitment to carbon neutrality by 2030."}
+{"audio_filename": "passionate_0083.wav", "prompt_text": "[PROMPT: Read like a labor organizer with economic justice drive] I'll push for fair wages in every contract we negotiate."}
+{"audio_filename": "passionate_0085.wav", "prompt_text": "[PROMPT: Read like a policy maker with grassroots respect] I'll champion policies that center frontline community voices."}
+{"audio_filename": "passionate_0086.wav", "prompt_text": "[PROMPT: Read like an accessibility lead with inclusive mission] Let's build systems that include—not exclude—people with disabilities."}
+{"audio_filename": "passionate_0087.wav", "prompt_text": "[PROMPT: Read like a data scientist with protective urgency] I'll speak up whenever data is used to harm vulnerable populations."}
+{"audio_filename": "passionate_0088.wav", "prompt_text": "[PROMPT: Read like an environmental justice advocate with moral clarity] We must act now to protect clean water as a human right."}
+{"audio_filename": "passionate_0090.wav", "prompt_text": "[PROMPT: Read like a public health director with systemic belief] Let's invest in community health workers as public health backbone."}
+{"audio_filename": "passionate_0091.wav", "prompt_text": "[PROMPT: Read like a digital rights advocate with principled fire] I'll defend net neutrality as essential to democratic discourse."}
+{"audio_filename": "passionate_0092.wav", "prompt_text": "[PROMPT: Read like an educator with moral conviction] Every child has the right to safe, quality education."}
+{"audio_filename": "passionate_0093.wav", "prompt_text": "[PROMPT: Read like an environmentalist with community voice] Clean air is not a privilege—it's a fundamental human right."}
+{"audio_filename": "passionate_0095.wav", "prompt_text": "[PROMPT: Read like a social worker with systemic clarity] Housing stability is the foundation of health and dignity."}
+{"audio_filename": "passionate_0100.wav", "prompt_text": "[PROMPT: Read like a legal reformer with compassionate resolve] Restorative justice heals communities—not just punishes individuals."}
+{"audio_filename": "passionate_0103.wav", "prompt_text": "[PROMPT: Read like a youth organizer with intergenerational justice] I'll ensure youth voices shape the climate policy we adopt."}
+{"audio_filename": "passionate_0104.wav", "prompt_text": "[PROMPT: Read like a circular economy advocate with systemic urgency] We must build a repair economy—not just a throwaway one."}
+{"audio_filename": "passionate_0105.wav", "prompt_text": "[PROMPT: Read like a housing justice activist with anti-gentrification fire] I'll champion community land trusts to prevent displacement."}
+{"audio_filename": "passionate_0106.wav", "prompt_text": "[PROMPT: Read like a journalist with civic mission] Let's fund public media as essential democratic infrastructure."}
+{"audio_filename": "passionate_0108.wav", "prompt_text": "[PROMPT: Read like a feminist economist with visibility urgency] We should recognize care work as foundational economic labor."}
+{"audio_filename": "passionate_0110.wav", "prompt_text": "[PROMPT: Read like a disability advocate with leadership respect] Let's center disability justice—not just accessibility compliance."}
+{"audio_filename": "passionate_0111.wav", "prompt_text": "[PROMPT: Read like a language justice advocate with cultural reverence] Every person deserves to access government services in their language."}
+{"audio_filename": "passionate_0112.wav", "prompt_text": "[PROMPT: Read like a water protector with community sovereignty] Clean water is a right—not a commodity to be privatized."}
+{"audio_filename": "passionate_0115.wav", "prompt_text": "[PROMPT: Read like a policy scholar with historical accountability] Reparations are not charity—they're justice in motion."}
+{"audio_filename": "passionate_0116.wav", "prompt_text": "[PROMPT: Read like a physician with universal care conviction] Healthcare is a human right, not a privilege for the insured."}
+{"audio_filename": "passionate_0117.wav", "prompt_text": "[PROMPT: Read like a decolonial scientist with respectful collaboration] Indigenous data sovereignty is non-negotiable in research."}
+{"audio_filename": "passionate_0118.wav", "prompt_text": "[PROMPT: Read like a labor leader with moral clarity] Every worker deserves dignity, safety, and a living wage."}
+{"audio_filename": "passionate_0119.wav", "prompt_text": "[PROMPT: Read like a tech justice organizer with systemic lens] Digital redlining must be named and dismantled."}
+{"audio_filename": "passionate_0120.wav", "prompt_text": "[PROMPT: Read like a historian with restorative purpose] Truth-telling about history is the first step toward healing."}
+{"audio_filename": "sarcastic_0001.wav", "prompt_text": "[PROMPT: Read like a worker with faux enthusiasm] Oh, I love getting emails at 11 PM."}
+{"audio_filename": "sarcastic_0002.wav", "prompt_text": "[PROMPT: Read like a teammate with sweet exhaustion] Sure, let's add one more thing to the agenda."}
+{"audio_filename": "sarcastic_0003.wav", "prompt_text": "[PROMPT: Read like an engineer with dry disbelief] Wow, another system outage during peak hours."}
+{"audio_filename": "sarcastic_0005.wav", "prompt_text": "[PROMPT: Read like a presenter with polished frustration] Great, the Wi-Fi died during the demo."}
+{"audio_filename": "sarcastic_0006.wav", "prompt_text": "[PROMPT: Read like a veteran with weary repetition] I'm so glad we're having this conversation again."}
+{"audio_filename": "sarcastic_0007.wav", "prompt_text": "[PROMPT: Read like a developer with calm irony] Oh, perfect—another last-minute change."}
+{"audio_filename": "sarcastic_0008.wav", "prompt_text": "[PROMPT: Read like a manager with polite venom] Yes, because we definitely have time for this."}
+{"audio_filename": "sarcastic_0009.wav", "prompt_text": "[PROMPT: Read like a designer with controlled disbelief] Fantastic, the client changed their mind after sign-off."}
+{"audio_filename": "sarcastic_0010.wav", "prompt_text": "[PROMPT: Read like a planner with gentle accusation] Oh, I didn't realize we were ignoring deadlines now."}
+{"audio_filename": "sarcastic_0011.wav", "prompt_text": "[PROMPT: Read like an employee with hollow compliance] Sure, I'd be happy to work through the weekend."}
+{"audio_filename": "sarcastic_0012.wav", "prompt_text": "[PROMPT: Read like a participant with subtle jab] Wow, the meeting could've started on time for once."}
+{"audio_filename": "sarcastic_0013.wav", "prompt_text": "[PROMPT: Read like a product lead with calm chaos] Oh, I love it when plans change five minutes before launch."}
+{"audio_filename": "sarcastic_0014.wav", "prompt_text": "[PROMPT: Read like a coordinator with bureaucratic irony] Yes, because nothing says 'efficiency' like three approval layers."}
+{"audio_filename": "sarcastic_0015.wav", "prompt_text": "[PROMPT: Read like a support agent with practiced patience] Great, another 'urgent' request with no context."}
+{"audio_filename": "sarcastic_0016.wav", "prompt_text": "[PROMPT: Read like a creator with quiet resignation] Oh, I'm thrilled to redo this for the fourth time."}
+{"audio_filename": "sarcastic_0017.wav", "prompt_text": "[PROMPT: Read like a teammate with polite protest] Sure, let's schedule the meeting during lunch again."}
+{"audio_filename": "sarcastic_0018.wav", "prompt_text": "[PROMPT: Read like an office regular with tired irony] Wow, the coffee machine is broken—what a surprise."}
+{"audio_filename": "sarcastic_0019.wav", "prompt_text": "[PROMPT: Read like a freelancer with professional dryness] Oh, I didn't know we were paying by exposure now."}
+{"audio_filename": "sarcastic_0020.wav", "prompt_text": "[PROMPT: Read like a busy exec with clipped sweetness] Yes, because my calendar is totally empty today."}
+{"audio_filename": "sarcastic_0021.wav", "prompt_text": "[PROMPT: Read like a collaborator with gentle exasperation] Fantastic, the file you sent is in an unreadable format."}
+{"audio_filename": "sarcastic_0023.wav", "prompt_text": "[PROMPT: Read like an IT specialist with deadpan offer] Sure, I'll just magically fix it without any details."}
+{"audio_filename": "sarcastic_0025.wav", "prompt_text": "[PROMPT: Read like a speaker with ironic timing] Oh, perfect—my laptop died right before the presentation."}
+{"audio_filename": "sarcastic_0026.wav", "prompt_text": "[PROMPT: Read like a client with velvet criticism] Yes, because nothing builds trust like missed promises."}
+{"audio_filename": "sarcastic_0027.wav", "prompt_text": "[PROMPT: Read like a commuter with practiced irony] Great, the train is delayed again—how unexpected."}
+{"audio_filename": "sarcastic_0028.wav", "prompt_text": "[PROMPT: Read like a UX designer with polite pushback] Sure, let's ignore the user research one more time."}
+{"audio_filename": "sarcastic_0029.wav", "prompt_text": "[PROMPT: Read like a project lead with calm disbelief] Wow, the budget got cut after we finalized the plan."}
+{"audio_filename": "sarcastic_0030.wav", "prompt_text": "[PROMPT: Read like a requester with gentle correction] Oh, I didn't realize 'ASAP' meant 'whenever you feel like it.'"}
+{"audio_filename": "sarcastic_0032.wav", "prompt_text": "[PROMPT: Read like a recipient with soft frustration] Fantastic, the link you shared is expired."}
+{"audio_filename": "sarcastic_0033.wav", "prompt_text": "[PROMPT: Read like a new hire with ironic praise] Oh, I love it when documentation is 'self-explanatory.'"}
+{"audio_filename": "sarcastic_0034.wav", "prompt_text": "[PROMPT: Read like a developer with playful jab] Sure, I'll just read your mind for the requirements."}
+{"audio_filename": "sarcastic_0037.wav", "prompt_text": "[PROMPT: Read like a developer with dry irony] The update is still downloading."}
+{"audio_filename": "sarcastic_0038.wav", "prompt_text": "[PROMPT: Read like a client with velvet exasperation] I'm waiting for the confirmation email."}
+{"audio_filename": "sarcastic_0040.wav", "prompt_text": "[PROMPT: Read like a consultant with velvet jab] They're still reviewing the proposal."}
+{"audio_filename": "sarcastic_0042.wav", "prompt_text": "[PROMPT: Read like a developer with system irony] I haven't received the access code."}
+{"audio_filename": "sarcastic_0045.wav", "prompt_text": "[PROMPT: Read like a shopper with shipping irony] The package is still in transit."}
+{"audio_filename": "sarcastic_0046.wav", "prompt_text": "[PROMPT: Read like a DevOps lead with dry irony] The backup is still in progress."}
+{"audio_filename": "sarcastic_0048.wav", "prompt_text": "[PROMPT: Read like a researcher with ironic patience] I'm still waiting for the test results."}
+{"audio_filename": "sarcastic_0049.wav", "prompt_text": "[PROMPT: Read like an IT specialist with polished frustration] The connection hasn't been established yet."}
+{"audio_filename": "sarcastic_0052.wav", "prompt_text": "[PROMPT: Read like a vendor with velvet exasperation] I haven't received the signed contract."}
+{"audio_filename": "sarcastic_0055.wav", "prompt_text": "[PROMPT: Read like a freelancer with banking irony] The payment hasn't cleared in the system."}
+{"audio_filename": "sarcastic_0056.wav", "prompt_text": "[PROMPT: Read like a coworker with faux surprise] Oh, you remembered my coffee order."}
+{"audio_filename": "sarcastic_0057.wav", "prompt_text": "[PROMPT: Read like a manager with velvet jab] Thanks for staying late to help."}
+{"audio_filename": "sarcastic_0059.wav", "prompt_text": "[PROMPT: Read like a roommate with playful jab] Sorry I missed your call earlier."}
+{"audio_filename": "sarcastic_0060.wav", "prompt_text": "[PROMPT: Read like a veteran with sweet resignation] Sure, I can cover your shift."}
+{"audio_filename": "sarcastic_0061.wav", "prompt_text": "[PROMPT: Read like a participant with meeting irony] Oh, you joined the meeting after all."}
+{"audio_filename": "sarcastic_0062.wav", "prompt_text": "[PROMPT: Read like a teammate with velvet deflection] Fine, we can discuss it later."}
+{"audio_filename": "sarcastic_0063.wav", "prompt_text": "[PROMPT: Read like a planner with ironic praise] You stayed for the whole event—thanks."}
+{"audio_filename": "sarcastic_0064.wav", "prompt_text": "[PROMPT: Read like a receptionist with faux curiosity] Sorry, I didn't catch your name."}
+{"audio_filename": "sarcastic_0065.wav", "prompt_text": "[PROMPT: Read like a coworker with polished irony] Oh, you brought snacks—how thoughtful."}
+{"audio_filename": "sarcastic_0066.wav", "prompt_text": "[PROMPT: Read like a creator with velvet pushback] Thanks for the feedback on the draft."}
+{"audio_filename": "sarcastic_0067.wav", "prompt_text": "[PROMPT: Read like a plant parent with dry admiration] You remembered to water the plants—great."}
+{"audio_filename": "sarcastic_0069.wav", "prompt_text": "[PROMPT: Read like a regular with meeting irony] Oh, you came to the team lunch."}
+{"audio_filename": "sarcastic_0070.wav", "prompt_text": "[PROMPT: Read like a veteran with sweet compliance] Sure, I'll take notes for you."}
+{"audio_filename": "sarcastic_0071.wav", "prompt_text": "[PROMPT: Read like a commuter with urban irony] Thanks for holding the door."}
+{"audio_filename": "sarcastic_0073.wav", "prompt_text": "[PROMPT: Read like a participant with sweet surrender] Fine, I'll go first if no one else will."}
+{"audio_filename": "sarcastic_0074.wav", "prompt_text": "[PROMPT: Read like a allergy-sufferer with polite irony] Oh, you brought your dog—how nice."}
+{"audio_filename": "sarcastic_0075.wav", "prompt_text": "[PROMPT: Read like a veteran with faux regret] Sorry, I forgot to mention that earlier."}
+{"audio_filename": "sarcastic_0076.wav", "prompt_text": "[PROMPT: Read like a veteran with dry irony] The system is operating within normal parameters."}
+{"audio_filename": "sarcastic_0077.wav", "prompt_text": "[PROMPT: Read like a maintainer with legacy disbelief] All tests have passed the validation suite."}
+{"audio_filename": "sarcastic_0078.wav", "prompt_text": "[PROMPT: Read like a user with ironic praise] The network is stable and responsive."}
+{"audio_filename": "sarcastic_0086.wav", "prompt_text": "[PROMPT: Read like a developer with resource irony] The cluster is running at 85% efficiency."}
+{"audio_filename": "sarcastic_0088.wav", "prompt_text": "[PROMPT: Read like a dev with ironic praise] The authentication service is online and responsive."}
+{"audio_filename": "sarcastic_0089.wav", "prompt_text": "[PROMPT: Read like an engineer with dry readiness] The backup generator is in standby mode."}
+{"audio_filename": "sarcastic_0090.wav", "prompt_text": "[PROMPT: Read like a pentester with sweet relief] The certificate is valid for another 90 days."}
+{"audio_filename": "sarcastic_0091.wav", "prompt_text": "[PROMPT: Read like a legacy sysadmin with disbelief] The container orchestration is functioning as designed."}
+{"audio_filename": "sarcastic_0092.wav", "prompt_text": "[PROMPT: Read like a contractor with velvet jab] The user permissions have been synchronized."}
+{"audio_filename": "sarcastic_0093.wav", "prompt_text": "[PROMPT: Read like a backend with ironic praise] The CDN cache is warm and serving assets."}
+{"audio_filename": "sarcastic_0096.wav", "prompt_text": "[PROMPT: Read like a legacy DBA with ironic calm] The database replication is in sync across regions."}
+{"audio_filename": "sarcastic_0099.wav", "prompt_text": "[PROMPT: Read like a developer with ironic praise] The auto-scaling group is maintaining desired capacity."}
+{"audio_filename": "sarcastic_0101.wav", "prompt_text": "[PROMPT: Read like a teammate with faux surprise] Oh, you remembered the deadline this time."}
+{"audio_filename": "sarcastic_0102.wav", "prompt_text": "[PROMPT: Read like a developer with dry irony] Fantastic—the build passed on the first try."}
+{"audio_filename": "sarcastic_0103.wav", "prompt_text": "[PROMPT: Read like a veteran with meeting irony] Wow, the agenda actually matches the discussion."}
+{"audio_filename": "sarcastic_0104.wav", "prompt_text": "[PROMPT: Read like a client with velvet exasperation] I love receiving updates after the fact."}
+{"audio_filename": "sarcastic_0106.wav", "prompt_text": "[PROMPT: Read like a user with polished frustration] Great, the password reset link expired in 60 seconds."}
+{"audio_filename": "sarcastic_0108.wav", "prompt_text": "[PROMPT: Read like a planner with sweet resignation] Perfect—another 'quick sync' that lasted an hour."}
+{"audio_filename": "sarcastic_0109.wav", "prompt_text": "[PROMPT: Read like a support agent with practiced patience] Wonderful, the error message is just 'something went wrong.'"}
+{"audio_filename": "sarcastic_0110.wav", "prompt_text": "[PROMPT: Read like a remote worker with digital boundary irony] I'm thrilled the team chat blew up at midnight again."}
+{"audio_filename": "sarcastic_0111.wav", "prompt_text": "[PROMPT: Read like a buyer with shipping irony] Oh, the package arrived exactly when you said it would."}
+{"audio_filename": "sarcastic_0112.wav", "prompt_text": "[PROMPT: Read like a designer with professional sigh] Yes, because 'make it pop' is such clear direction."}
+{"audio_filename": "sarcastic_0113.wav", "prompt_text": "[PROMPT: Read like a dev lead with deadpan warning] Sure, let's ship without QA—what could go wrong?"}
+{"audio_filename": "sarcastic_0114.wav", "prompt_text": "[PROMPT: Read like a employee with ritual fatigue] Oh, I'm so glad we're having this conversation again."}
+{"audio_filename": "sarcastic_0115.wav", "prompt_text": "[PROMPT: Read like a traveler with cosmic timing] Perfect—my flight's canceled the night before the conference."}
+{"audio_filename": "sarcastic_0117.wav", "prompt_text": "[PROMPT: Read like a user with security absurdity] Great, the new password requires 17 characters and a haiku."}
+{"audio_filename": "sarcastic_0118.wav", "prompt_text": "[PROMPT: Read like a colleague with soft accusation] Oh, I didn't realize 'collaboration' meant doing it all myself."}
+{"audio_filename": "sarcastic_0119.wav", "prompt_text": "[PROMPT: Read like a participant with thread exhaustion] Wow, the email chain has 60 replies and still no decision."}
+{"audio_filename": "sarcastic_0120.wav", "prompt_text": "[PROMPT: Read like a vendor with professional irony] Yes, because nothing says 'trust' like weekly reorganizations."}
+{"audio_filename": "warm_0001.wav", "prompt_text": "[PROMPT: Read like a friend with thoughtful gesture] I saved a seat for you near the window."}
+{"audio_filename": "warm_0002.wav", "prompt_text": "[PROMPT: Read like a host with quiet care] I made an extra portion in case you were hungry."}
+{"audio_filename": "warm_0003.wav", "prompt_text": "[PROMPT: Read like a close friend with sincere interest] It's been a little while—how have you really been?"}
+{"audio_filename": "warm_0004.wav", "prompt_text": "[PROMPT: Read like a partner with attentive recall] I remember you mentioned this was your favorite."}
+{"audio_filename": "warm_0005.wav", "prompt_text": "[PROMPT: Read like a listener with open patience] I'm here whenever you're ready to talk."}
+{"audio_filename": "warm_0007.wav", "prompt_text": "[PROMPT: Read like a roommate with small kindness] I kept your favorite mug clean for you."}
+{"audio_filename": "warm_0008.wav", "prompt_text": "[PROMPT: Read like a caregiver with gentle offer] The soup's still warm if you'd like some."}
+{"audio_filename": "warm_0009.wav", "prompt_text": "[PROMPT: Read like a longtime friend with nostalgic smile] Your handwriting hasn't changed a bit."}
+{"audio_filename": "warm_0010.wav", "prompt_text": "[PROMPT: Read like a family member with considerate adjustment] I set the thermostat a little higher for you."}
+{"audio_filename": "warm_0011.wav", "prompt_text": "[PROMPT: Read like a visitor with quiet thoughtfulness] I brought your favorite tea—just in case."}
+{"audio_filename": "warm_0012.wav", "prompt_text": "[PROMPT: Read like a recipient with heartfelt gratitude] It means a lot that you remembered my birthday."}
+{"audio_filename": "warm_0014.wav", "prompt_text": "[PROMPT: Read like a sibling with playful affection] I saved the last slice for you."}
+{"audio_filename": "warm_0016.wav", "prompt_text": "[PROMPT: Read like a host with subtle attention] I made sure your chair was in the sun."}
+{"audio_filename": "warm_0019.wav", "prompt_text": "[PROMPT: Read like an old friend with joyful recognition] Your laugh hasn't changed since college."}
+{"audio_filename": "warm_0020.wav", "prompt_text": "[PROMPT: Read like a neighbor with helpful kindness] I watered your herbs while you were away."}
+{"audio_filename": "warm_0021.wav", "prompt_text": "[PROMPT: Read like a coworker with thoughtful gesture] I left the book you liked on your desk."}
+{"audio_filename": "warm_0024.wav", "prompt_text": "[PROMPT: Read like a student with appreciative warmth] Your notes really helped me understand this."}
+{"audio_filename": "warm_0025.wav", "prompt_text": "[PROMPT: Read like a partner with tender memory] I remember how much you love rainy days."}
+{"audio_filename": "warm_0026.wav", "prompt_text": "[PROMPT: Read like a friend with gentle concern] You've been on my mind lately."}
+{"audio_filename": "warm_0027.wav", "prompt_text": "[PROMPT: Read like a cooking buddy with helpful care] I saved the recipe you asked for."}
+{"audio_filename": "warm_0028.wav", "prompt_text": "[PROMPT: Read like a host with sincere welcome] Your presence makes this place feel like home."}
+{"audio_filename": "warm_0029.wav", "prompt_text": "[PROMPT: Read like a friend with quiet stewardship] I kept your scarf safe in the closet."}
+{"audio_filename": "warm_0030.wav", "prompt_text": "[PROMPT: Read like a partner with everyday tenderness] I kept your coffee warm on the counter."}
+{"audio_filename": "warm_0031.wav", "prompt_text": "[PROMPT: Read like a friend with grateful reflection] You make even small moments feel special."}
+{"audio_filename": "warm_0032.wav", "prompt_text": "[PROMPT: Read like a roommate with quiet consideration] I left the window open a crack for fresh air."}
+{"audio_filename": "warm_0034.wav", "prompt_text": "[PROMPT: Read like a host with unhurried offer] The kettle's hot if you'd like a cup."}
+{"audio_filename": "warm_0035.wav", "prompt_text": "[PROMPT: Read like a grandparent with consistent love] The cookies are in the blue tin, like always."}
+{"audio_filename": "warm_0037.wav", "prompt_text": "[PROMPT: Read like a grateful teammate with soft sincerity] Thanks for staying late to help."}
+{"audio_filename": "warm_0038.wav", "prompt_text": "[PROMPT: Read like a collaborator with relieved appreciation] You brought the report after all."}
+{"audio_filename": "warm_0039.wav", "prompt_text": "[PROMPT: Read like a friend with genuine regret] Sorry I missed your call earlier."}
+{"audio_filename": "warm_0040.wav", "prompt_text": "[PROMPT: Read like a supportive colleague with willing tone] Sure, I can cover your shift."}
+{"audio_filename": "warm_0041.wav", "prompt_text": "[PROMPT: Read like a host with gentle welcome] Oh, you joined the meeting after all."}
+{"audio_filename": "warm_0044.wav", "prompt_text": "[PROMPT: Read like a host with gentle re-ask] Sorry, I didn't catch your name."}
+{"audio_filename": "warm_0046.wav", "prompt_text": "[PROMPT: Read like a writer with appreciative calm] Thanks for the feedback on the draft."}
+{"audio_filename": "warm_0047.wav", "prompt_text": "[PROMPT: Read like a roommate with quiet gratitude] You remembered to water the plants—great."}
+{"audio_filename": "warm_0049.wav", "prompt_text": "[PROMPT: Read like a colleague with genuine welcome] Oh, you came to the team lunch."}
+{"audio_filename": "warm_0050.wav", "prompt_text": "[PROMPT: Read like a friend with willing support] Sure, I'll take notes for you."}
+{"audio_filename": "warm_0051.wav", "prompt_text": "[PROMPT: Read like a passerby with gentle appreciation] Thanks for holding the door."}
+{"audio_filename": "warm_0052.wav", "prompt_text": "[PROMPT: Read like a host with heartfelt thanks] You helped with the setup—really appreciate it."}
+{"audio_filename": "warm_0054.wav", "prompt_text": "[PROMPT: Read like a neighbor with genuine delight] Oh, you brought your dog—how nice."}
+{"audio_filename": "warm_0055.wav", "prompt_text": "[PROMPT: Read like a colleague with gentle correction] Sorry, I forgot to mention that earlier."}
+{"audio_filename": "warm_0056.wav", "prompt_text": "[PROMPT: Read like a longtime friend with quiet fondness] Your laugh always lifts my day."}
+{"audio_filename": "warm_0057.wav", "prompt_text": "[PROMPT: Read like a sibling with playful affection] I saved the last cookie for you."}
+{"audio_filename": "warm_0058.wav", "prompt_text": "[PROMPT: Read like a host with sincere admiration] You always know how to make people feel welcome."}
+{"audio_filename": "warm_0060.wav", "prompt_text": "[PROMPT: Read like a neighbor with admiring kindness] Your garden looks even more beautiful this year."}
+{"audio_filename": "warm_0061.wav", "prompt_text": "[PROMPT: Read like a partner with tender memory] I remembered how much you love rainy Sundays."}
+{"audio_filename": "warm_0063.wav", "prompt_text": "[PROMPT: Read like a host with subtle care] I made sure your chair was in the sunlight."}
+{"audio_filename": "warm_0065.wav", "prompt_text": "[PROMPT: Read like a parent with protective thoughtfulness] I kept the porch light on for your late walk."}
+{"audio_filename": "warm_0066.wav", "prompt_text": "[PROMPT: Read like a colleague with quiet gratitude] You always bring such calm to the room."}
+{"audio_filename": "warm_0067.wav", "prompt_text": "[PROMPT: Read like a friend with considerate habit] I saved the quiet corner of the café for you."}
+{"audio_filename": "warm_0068.wav", "prompt_text": "[PROMPT: Read like a witness with soft acknowledgment] Your kindness didn't go unnoticed today."}
+{"audio_filename": "warm_0069.wav", "prompt_text": "[PROMPT: Read like a roommate with small consistency] I kept your mug clean and ready for tomorrow."}
+{"audio_filename": "warm_0070.wav", "prompt_text": "[PROMPT: Read like a mentor with proud encouragement] You've come such a long way—I'm so glad to see it."}
+{"audio_filename": "warm_0071.wav", "prompt_text": "[PROMPT: Read like a neighbor with quiet appreciation] I noticed you've been watering the community plants."}
+{"audio_filename": "warm_0072.wav", "prompt_text": "[PROMPT: Read like a loved one with tender familiarity] Your voice on the phone always feels like coming home."}
+{"audio_filename": "warm_0074.wav", "prompt_text": "[PROMPT: Read like a friend with deep gratitude] You always remember the little things that matter."}
+{"audio_filename": "warm_0077.wav", "prompt_text": "[PROMPT: Read like a caregiver with practical kindness] I made sure the path was clear for your morning walk."}
+{"audio_filename": "warm_0080.wav", "prompt_text": "[PROMPT: Read like an old friend with nostalgic smile] Your handwriting still brings back such warm memories."}
+{"audio_filename": "warm_0082.wav", "prompt_text": "[PROMPT: Read like a friend with empathetic insight] You always know just when someone needs a quiet moment."}
+{"audio_filename": "warm_0083.wav", "prompt_text": "[PROMPT: Read like a partner with everyday tenderness] I kept your coffee warm on the counter for you."}
+{"audio_filename": "warm_0084.wav", "prompt_text": "[PROMPT: Read like a listener with unhurried delight] Your stories always make the time pass so gently."}
+{"audio_filename": "warm_0085.wav", "prompt_text": "[PROMPT: Read like a confidant with validating presence] I'm so glad you felt comfortable sharing that with me."}
+{"audio_filename": "warm_0086.wav", "prompt_text": "[PROMPT: Read like a grandchild with intergenerational care] I saved the rocking chair by the window for your visit."}
+{"audio_filename": "warm_0087.wav", "prompt_text": "[PROMPT: Read like a friend with quiet companionship] You always know how to make silence feel comfortable."}
+{"audio_filename": "warm_0088.wav", "prompt_text": "[PROMPT: Read like a partner with habitual tenderness] I kept your favorite blanket folded at the foot of the couch."}
+{"audio_filename": "warm_0090.wav", "prompt_text": "[PROMPT: Read like a neighbor with joyful observation] I noticed you've been leaving little notes for the mail carrier."}
+{"audio_filename": "warm_0091.wav", "prompt_text": "[PROMPT: Read like a parent with sincere admiration] You have such a gentle way with children."}
+{"audio_filename": "warm_0092.wav", "prompt_text": "[PROMPT: Read like a gardener with seasonal thoughtfulness] I saved the first strawberries of the season for you."}
+{"audio_filename": "warm_0094.wav", "prompt_text": "[PROMPT: Read like a host with memory-based care] I kept your teacup on the shelf where you left it last time."}
+{"audio_filename": "warm_0095.wav", "prompt_text": "[PROMPT: Read like a friend with sustained empathy] You always remember to ask about my sister's recovery."}
+{"audio_filename": "warm_0097.wav", "prompt_text": "[PROMPT: Read like a loved one with tender recognition] Your voice on the voicemail always feels like a hug."}
+{"audio_filename": "warm_0098.wav", "prompt_text": "[PROMPT: Read like a reading partner with shared anticipation] I saved the last page of the novel for us to read together."}
+{"audio_filename": "warm_0101.wav", "prompt_text": "[PROMPT: Read like a childhood friend with poetic fondness] Your laugh still sounds like summer evenings at the lake."}
+{"audio_filename": "warm_0103.wav", "prompt_text": "[PROMPT: Read like someone comforted with deep appreciation] You always know when to bring soup and when to sit quietly."}
+{"audio_filename": "warm_0104.wav", "prompt_text": "[PROMPT: Read like a family member with grounding ritual] I kept your spot at the kitchen table clear for you."}
+{"audio_filename": "warm_0105.wav", "prompt_text": "[PROMPT: Read like a colleague with quiet admiration] Your kindness to the new intern didn't go unnoticed."}
+{"audio_filename": "warm_0107.wav", "prompt_text": "[PROMPT: Read like a neighbor with joyful observation] I noticed you've been leaving little notes for the mail carrier."}
+{"audio_filename": "warm_0108.wav", "prompt_text": "[PROMPT: Read like a gardener with seasonal thoughtfulness] I saved the first strawberries of the season for you."}
+{"audio_filename": "warm_0110.wav", "prompt_text": "[PROMPT: Read like a family member with grounding ritual] I kept your spot at the kitchen table clear for you."}
+{"audio_filename": "warm_0111.wav", "prompt_text": "[PROMPT: Read like a listener with unhurried delight] Your stories always make the time pass so gently."}
+{"audio_filename": "warm_0113.wav", "prompt_text": "[PROMPT: Read like a friend with empathetic insight] You always know just when someone needs a quiet moment."}
+{"audio_filename": "warm_0114.wav", "prompt_text": "[PROMPT: Read like a host with cozy consideration] I kept your spot by the fire for you tonight."}
+{"audio_filename": "warm_0115.wav", "prompt_text": "[PROMPT: Read like a partner with everyday tenderness] I kept your coffee warm on the counter for you."}
+{"audio_filename": "warm_0116.wav", "prompt_text": "[PROMPT: Read like a community member with quiet pride] Your garden bench is dry after the morning rain."}
+{"audio_filename": "warm_0117.wav", "prompt_text": "[PROMPT: Read like a housemate with appreciative calm] Your presence turns even rainy days into something cozy."}
+{"audio_filename": "warm_0119.wav", "prompt_text": "[PROMPT: Read like a colleague with quiet admiration] Your kindness to the new intern didn't go unnoticed."}
+{"audio_filename": "warm_0120.wav", "prompt_text": "[PROMPT: Read like a loved one with tender familiarity] Your voice on the phone always feels like coming home."}

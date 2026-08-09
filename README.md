@@ -11,7 +11,7 @@
 
 SpeechSense is released in two partitions, hosted on Hugging Face:
 
-| Partition | Clips | Text Source | Validation | Link |
-|---|---|---|---|---|
-| Test Set | 669 | Qwen3-Max | Human-validated | [BruceW13/SpeechSense](https://huggingface.co/datasets/BruceW13/SpeechSense) |
-| Training Set | 1,522 | Gemini 3 Pro | Weakly-supervised | [BruceW13/SpeechSense-Training](https://huggingface.co/datasets/BruceW13/SpeechSense-Training) |
+| Partition | Clips | Text Source | Link |
+|---|---|---|---|
+| Test Set | 669 | Qwen3-Max | [BruceW13/SpeechSense](https://huggingface.co/datasets/BruceW13/SpeechSense) |
+| Training Set | 1,522 | Gemini 3 Pro | [BruceW13/SpeechSense-Training](https://huggingface.co/datasets/BruceW13/SpeechSense-Training) |
