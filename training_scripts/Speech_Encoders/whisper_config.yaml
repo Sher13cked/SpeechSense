@@ -1,0 +1,31 @@
+# Whisper模型训练配置
+
+# 数据路径
+train_jsonl: "path/to/train/data.jsonl"
+test_jsonl: "path/to/test/data.jsonl"
+base_path: "path/to/base/path"
+
+# 模型配置
+model_name: "openai/whisper-large-v3"  # 可选: whisper-tiny, whisper-small, whisper-base, whisper-medium, whisper-large, whisper-large-v2
+num_labels: 8
+pooling_type: "attention"  # "mean", "max", "attention"
+
+# 训练超参数
+batch_size: 16
+num_epochs_stage1: 15  # 阶段1：冻结backbone，训练分类头
+num_epochs_stage2: 10  # 阶段2：微调整个模型
+learning_rate_stage1: 0.001
+learning_rate_stage2: 0.00001
+weight_decay: 0.01
+
+# 数据配置
+target_sr: 16000  # 采样率（Whisper固定使用16kHz）
+max_audio_length: null  # null表示不限制音频长度
+train_val_split: 0.2  # 验证集比例
+
+# 其他配置
+device: "cuda"
+num_workers: 4
+save_dir: "./checkpoints"
+log_dir: "./results"
+seed: 42
