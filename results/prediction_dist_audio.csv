@@ -1,0 +1,9 @@
+class,Qwen2.5-Omni-3B (audio),Qwen2.5-Omni-7B (audio),Whisper-large-v3,HuBERT-large,Wav2Vec2-large
+confident,20.63,21.38,9.72,15.99,7.47
+nervous,16.14,11.51,12.41,10.31,13.15
+warm,14.20,10.31,11.21,15.99,18.54
+apathetic,10.31,12.26,19.73,19.13,25.71
+passionate,14.50,10.16,5.83,6.43,4.78
+impatient,13.00,12.26,8.67,4.04,3.29
+sarcastic,6.58,14.95,22.57,18.98,8.82
+neutral,4.63,7.17,9.87,9.12,18.24

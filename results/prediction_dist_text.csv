@@ -1,0 +1,9 @@
+class,Qwen2.5-Omni-3B (text),Qwen2.5-Omni-7B (text),Qwen2.5-Instruct-3B (text),Qwen2.5-Instruct-7B (text)
+confident,16.74,0.00,0.00,33.63
+nervous,0.00,10.16,0.00,0.00
+warm,5.53,3.14,87.00,0.00
+apathetic,5.38,0.45,0.00,0.00
+passionate,3.29,2.54,0.00,1.64
+impatient,69.06,3.29,0.00,30.04
+sarcastic,0.00,80.42,13.00,34.68
+neutral,0.00,0.00,0.00,0.00
