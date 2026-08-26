@@ -49,3 +49,16 @@ synthesis_directives/              Role-play style prompts passed to the TTS eng
 training_scripts/                  Fine-tuning code for each model family
 HYPERPARAMETERS.md                 Training configuration for all nine models
 ```
+
+## Citation
+```bibtex
+@misc{ma2026speechsenseparalinguisticfocuseddatasetfinegrained,
+      title={SpeechSense: A Paralinguistic-Focused Dataset for Fine-Grained Speech Sentiment Analysis}, 
+      author={Shicheng Ma and Wenqian Cui and Irwin King},
+      year={2026},
+      eprint={2608.17931},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2608.17931}, 
+}
+```
