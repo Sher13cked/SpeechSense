@@ -9,7 +9,7 @@
 
 ## News
 
-- 🎉🎉🎉 **2026-07** — SpeechSense has been accepted to the ACM Multimedia 2026 Dataset Track!
+- **[2026-07]** 🎉🎉🎉 SpeechSense has been accepted to the **ACM Multimedia 2026** Dataset Track!
 
 ## Overview
 
