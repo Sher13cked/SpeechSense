@@ -1,5 +1,7 @@
 # SpeechSense
 
+[![ACM MM 2026](https://img.shields.io/badge/ACM%20MM-2026-blue)](https://2026.acmmm.org/)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.17931-b31b1b.svg)](https://arxiv.org/abs/2608.17931)
 [![Test Set](https://img.shields.io/badge/🤗%20Test%20Set-SpeechSense-yellow)](https://huggingface.co/datasets/BruceW13/SpeechSense)
 [![Training Set](https://img.shields.io/badge/🤗%20Training%20Set-SpeechSense--Training-yellow)](https://huggingface.co/datasets/BruceW13/SpeechSense-Training)
 
@@ -51,6 +53,9 @@ HYPERPARAMETERS.md                 Training configuration for all nine models
 ```
 
 ## Citation
+
+If you find this dataset useful, please consider citing our paper:
+
 ```bibtex
 @misc{ma2026speechsenseparalinguisticfocuseddatasetfinegrained,
       title={SpeechSense: A Paralinguistic-Focused Dataset for Fine-Grained Speech Sentiment Analysis}, 
@@ -60,5 +65,6 @@ HYPERPARAMETERS.md                 Training configuration for all nine models
       archivePrefix={arXiv},
       primaryClass={cs.CL},
       url={https://arxiv.org/abs/2608.17931}, 
+      note={Accepted to ACM MM 2026}
 }
 ```
